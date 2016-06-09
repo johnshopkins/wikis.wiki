@@ -1,6 +1,11 @@
 ## Wikis
 
+#### Hub
+* [shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-shortcodes)
+
+#### jhu.edu
+
+
 #### Shortcodes
 
-* [Hub](https://github.com/johnshopkins/wikis/wiki/Hub-shortcodes)
-* [jhu.edu](https://github.com/johnshopkins/wikis/wiki/jhu.edu-shortcodes)
+* [shortcodes](https://github.com/johnshopkins/wikis/wiki/jhu.edu-shortcodes)
