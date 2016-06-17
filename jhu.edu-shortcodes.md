@@ -13,7 +13,7 @@ Displays an RSS feed.
 * **`empty_text`**: _String. Text to display if the feed is empty.
 
 #### Image
-`[image id=1234 size="{size}" align="{align}"]`
+`[image id="1234" size="{size}" align="{align}"]`
 
 Displays an image object based on parameters:
 
