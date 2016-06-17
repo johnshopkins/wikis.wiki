@@ -20,3 +20,12 @@ Display a searchbox to search a given GSA collection.
 Display a subscribe form.
 
 * **`to`**: _String_. `digitalmagazine` or `hubemail`
+
+
+#### Teaser
+`[teaser id="{id}"]` or `[teaser ids="{ids}"]`
+
+Display a teaser or group or teasers.
+
+* **`id`**: _Number_. ID of teasers
+* **`ids`**: _String_. Comma-separated list of IDs
