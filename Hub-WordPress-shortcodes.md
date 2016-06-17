@@ -1,7 +1,14 @@
-#### Image
-`[image id=1234 size="{size}" align="{align}"]`
+#### Publication archives
+`[pubarchives publication="{publication}"]`
 
-Displays an image object based on parameters:
+Display the archives of either the gazette or magazine.
 
-* **`size`**: _String_. Image size to display. Available sizes are `small`, `medium` or `large`
-* **`align`**: _String. How to align the image when inline with text. Available alignments are `left` and `right`.
+* **`publication`**: _String_. `gazette` or `magazine`
+
+
+#### Searchbox
+`[pubarchives collection="{collection}"]`
+
+Display a searchbox to search a given GSA collection.
+
+* **`collection`**: _String_. `hub` or `gazette`
