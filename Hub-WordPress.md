@@ -1,6 +1,6 @@
 ### Media Fields
 
-* Title: Searchable name of the image
-* Caption: caption text that displays below the image
-* Alt Text: alternative text for accessibility
-* Description: image credit
+* __Title__: Searchable name of the image
+* __Caption__: caption text that displays below the image
+* __Alt Text__: alternative text for accessibility
+* __Description__: image credit
