@@ -1,5 +1,5 @@
 #### Image
-`[image id=1234 size="{size}" align="{align}"]`
+`[img id=1234 size="{size}" align="{align}"]`
 
 Displays an image object based on parameters:
 
