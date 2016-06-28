@@ -10,7 +10,7 @@ To set a Hub alert, go to Settings > Hub Alert
 * __Text__: Text of the alert
 * __Link__: Absolute link of where to send people for more information.
 * __Level__: alert level (color, really)
-* __Start date__: date on which the alert will start. Click "now" for today.
+* __Start date__: date on which the alert will start. Click "today" for today's date.
 * __Start time__: time at which that alert will start. Click "now" for the current time.
 * __End date__: date on which the alert will end.
 * __End time__: time at which that alert will end.
