@@ -14,3 +14,15 @@ To set a Hub alert, go to Settings > Hub Alert
 * __Start time__: time at which that alert will start. Click "now" for the current time.
 * __End date__: date on which the alert will end.
 * __End time__: time at which that alert will end.
+
+
+## See More
+
+Set collections to be used in the "see more" sections across the Hub.
+
+* __Suggested Hub articles__: used in the "you might also like" section on hub, magazine, and gazette articles
+* __Trending Hub articles__: used in the "trending" section on all articles
+* __Suggested Events__: used in the "featured" section on all events
+* __Trending Events__: used in the "trending" section on all events
+* __Suggested At Work articles__: used in the "you might also like" section on at work articles
+* __Trending At Work articles__: used in the "trending" section on at work articles
