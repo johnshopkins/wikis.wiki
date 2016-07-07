@@ -19,6 +19,7 @@ Most of the fields on a page are directly determined by the layout assigned to t
 * __Masthead__: which header should this page use? Options are hub, events, gazette, and magazine
 * __Layout__: which layout should this page use? (see below)
 * __Subtitle__: page subtitle
+* __Feed URL__: URL of RSS feed
 * __Subnavigation__: links to other pages
 * __Flexible content__: Currently only works on the "default" template. Gives editors the ability to add different types of content (like collections of articles, twitter feeds, teasers, etc...) to a page in a specific order.
 
