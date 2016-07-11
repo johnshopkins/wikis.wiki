@@ -1,4 +1,0 @@
-1. Download that latest version of Wordpress from [http://www.wordpress.org/download](http://www.wordpress.org/download).
-1. Unzip wordpress.zip. Open the wordpress folder and delete the `wp-content` folder.
-1. Copy all files from the wordpress folder into the local copy of the website. For HopkinsLocal and Brand, copy all files into `public_hmtml/wp`. For 10x2020progress and president, copy all files into `public_html`.
-1. Log into the back-end of WordPress. (/wp/wp-admin for HopkinsLocal and Brand, /wp-admin for 10x2020progress and president). You may be prompted to update the database, which is fine to do.
