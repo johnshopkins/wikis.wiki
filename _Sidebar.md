@@ -6,3 +6,6 @@ Hub Manager
  * [Sidebars](https://github.com/johnshopkins/wikis/wiki/Sidebars)
  * [Teasers](https://github.com/johnshopkins/wikis/wiki/Teasers)
 * [Settings](https://github.com/johnshopkins/wikis/wiki/settings)
+
+Misc
+* [Updating WordPress on the PHH shared server](https://github.com/johnshopkins/wikis/wiki/Updating-WordPress-on-the-PHH-shared-server)
