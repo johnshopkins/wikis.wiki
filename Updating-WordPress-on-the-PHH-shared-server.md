@@ -2,15 +2,15 @@
 
 | Location on computer  | Local URL                                                                | Location of WordPress | WordPress Login                                                   |
 |-----------------------|--------------------------------------------------------------------------|-----------------------|-------------------------------------------------------------------|
-| ~/www/10x2020progress | [http://local.10x2020progress.jhu.edu](local.10x2020progress.jhu.edu)    | public_html           | [/wp-admin](http://local.10x2020progress.jhu.edu/wp-admin)        |
-| ~/www/accessibility   | [http://local.accessibility.jhu.edu](local.accessibility.jhu.edu)        | public_html/wp        | [/wp/wp-admin](http://local.accessibility.jhu.edu/wp/wp-admin)    |
-| ~/www/brand           | [http://local.brand.jhu.edu](local.brand.jhu.edu)                        | public_html/wp        | [/wp/wp-admin](http://local.brand.jhu.edu/wp/wp-admin)            |
-| ~/www/gazette         | [http://local.archive.gazette.jhu.edu](local.archive.gazette.jhu.edu)    | public_html           | [/wp-admin](http://local.archive.gazette.jhu.edu/wp-admin)        |
-| ~/www/hopkinslocal    | [http://local.hopkinslocal.jhu.edu](local.hopkinslocal.jhu.edu)          | public_html/wp        | [/wp/wp-admin](http://local.hopkinslocal.jhu.edu/wp/wp-admin)     |
-| ~/www/magazine        | [http://local.archive.magazine.jhu.edu](local.archive.magazine.jhu.edu)  | public_html           | [/wp-admin](http://local.archive.magazine.jhu.edu/wp-admin)       |
-| ~/www/president       | [http://local.president.jhu.edu](local.president.jhu.edu)                | public_html           | [/wp-admin](http://local.president.jhu.edu/wp-admin)              |
-| ~/www/releases        | [http://local.releases.jhu.edu](ocal.releases.jhu.edu)                   | public_html           | [/wp-admin](http://local.releases.jhu.edu/wp-admin)               |
-| ~/www/umagazinology   | [http://local.umagazinology.jhu.edu](local.umagazinology.jhu.edu)        | public_html           | [/wp-admin](http://local.umagazinology.jhu.edu/wp-admin)          |
+| ~/www/10x2020progress | [local.10x2020progress.jhu.edu](http://local.10x2020progress.jhu.edu)    | public_html           | [/wp-admin](http://local.10x2020progress.jhu.edu/wp-admin)        |
+| ~/www/accessibility   | [local.accessibility.jhu.edu](http://local.accessibility.jhu.edu)        | public_html/wp        | [/wp/wp-admin](http://local.accessibility.jhu.edu/wp/wp-admin)    |
+| ~/www/brand           | [local.brand.jhu.edu](http://local.brand.jhu.edu)                        | public_html/wp        | [/wp/wp-admin](http://local.brand.jhu.edu/wp/wp-admin)            |
+| ~/www/gazette         | [local.archive.gazette.jhu.edu](http://local.archive.gazette.jhu.edu)    | public_html           | [/wp-admin](http://local.archive.gazette.jhu.edu/wp-admin)        |
+| ~/www/hopkinslocal    | [local.hopkinslocal.jhu.edu](http://local.hopkinslocal.jhu.edu)          | public_html/wp        | [/wp/wp-admin](http://local.hopkinslocal.jhu.edu/wp/wp-admin)     |
+| ~/www/magazine        | [local.archive.magazine.jhu.edu](http://local.archive.magazine.jhu.edu)  | public_html           | [/wp-admin](http://local.archive.magazine.jhu.edu/wp-admin)       |
+| ~/www/president       | [local.president.jhu.edu](http://local.president.jhu.edu)                | public_html           | [/wp-admin](http://local.president.jhu.edu/wp-admin)              |
+| ~/www/releases        | [local.releases.jhu.edu](http://local.releases.jhu.edu)                  | public_html           | [/wp-admin](http://local.releases.jhu.edu/wp-admin)               |
+| ~/www/umagazinology   | [local.umagazinology.jhu.edu](http://local.umagazinology.jhu.edu)        | public_html           | [/wp-admin](http://local.umagazinology.jhu.edu/wp-admin)          |
 
 ### How to upgrade WordPress
 
