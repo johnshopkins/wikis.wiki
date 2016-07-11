@@ -22,10 +22,10 @@
 
 #### Check for issues on local
 
+1. Browse around the website and make there there are no errors.
 1. Log into the back-end of WordPress. See above table for location of the WordPress admin.
 1. You may be prompted to update the database.
 1. In the admin dashboard, make sure the the WordPress version is the one you expect. Make sure there are no errors.
-1. Browse around the website and make there there are no errors.
 
 #### Upgrade on production
 
@@ -33,7 +33,7 @@
 
 #### Check for issues on production
 
+1. Browse around the website and make there there are no errors.
 1. Log into the back-end of WordPress. See above table for location of the WordPress admin.
 1. You may be prompted to update the database.
 1. In the admin dashboard, make sure the the WordPress version is the one you expect. Make sure there are no errors.
-1. Browse around the website and make there there are no errors.
