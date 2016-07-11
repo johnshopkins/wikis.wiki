@@ -29,7 +29,7 @@
 
 #### Upgrade on production
 
-1. Copy all WordPress files from the wordpress folder into the production copy of the website's WordPress instance. The location of WordPress will be the same on production as it is on local.
+1. Copy all WordPress files from the wordpress folder into the production copy of the website's WordPress instance. The location of WordPress will be relatively the same on production as it is on local.
 
 #### Check for issues on production
 
