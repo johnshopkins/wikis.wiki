@@ -8,4 +8,4 @@ Hub Manager
 * [Settings](https://github.com/johnshopkins/wikis/wiki/settings)
 
 Misc
-* [Updating WordPress on the PHH shared server](https://github.com/johnshopkins/wikis/wiki/Updating-WordPress-on-the-PHH-shared-server)
+* [Updating WordPress on the PHH shared server](https://github.com/johnshopkins/wikis/wiki/Updating-WordPress-on-the-PHP-shared-server)
