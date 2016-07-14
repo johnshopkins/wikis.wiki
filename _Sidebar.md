@@ -8,4 +8,5 @@ Hub Manager
 * [Settings](https://github.com/johnshopkins/wikis/wiki/settings)
 
 Misc
+* [Hub and jhu.edu deployment](https://github.com/johnshopkins/wikis/wiki/Hub-and-jhu.edu-deployment)
 * [Updating WordPress on the PHH shared server](https://github.com/johnshopkins/wikis/wiki/Updating-WordPress-on-the-PHP-shared-server)
