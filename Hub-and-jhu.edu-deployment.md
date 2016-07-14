@@ -1,6 +1,7 @@
 When you are ready to deploy to production:
 
-1. Merge master into your branch: `git merge --no-ff master`
+1. Checkout master and pull and changes: `git checkout master && git pull --tags origin master`
+1. Checkout your branch and merge master into your branch: `git checkout [yourbranch] && git merge --no-ff master`
 1. Deploy code to staging: `cap staging deploy`
 1. Double-check staging for any errors.
 1. Checkout master: `git checkout master`
