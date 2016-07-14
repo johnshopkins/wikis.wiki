@@ -1,36 +1,61 @@
-When you are ready to deploy to production:
+## Development
 
-1. **Checkout master and pull and changes.**
+1. In the WordPress theme repo ([machado](https://github.com/johnshopkins/machado) or [wphub](https://github.com/johnshopkins/wphub)), create a new branch based on the master branch. For example, if you are working on a bug fix, create a `bugfix` branch:
+
+  `git checkout master && git checkout -b bugfix`
+
+1. Push this new branch to GitHub.
+
+  `git push origin bugfix`
+
+1. In the base website repository ([jhu.edu](https://github.com/johnshopkins/jhu.edu) or [hub](https://github.com/johnshopkins/hub)), create a new branch based on the master branch. To keep things simple, make it the same name as the new branch on the WordPress repo.
+
+  `git checkout master && git checkout -b bugfix`
+
+1. Open `composer.json` and find the line where the version of the WordPress theme being used is defined. For example, in the Hub's composer.json, this is the correct line:
+
+  `"johnshopkins/wphub": "dev-master"`
+
+1. Update the branch alias being used from `dev-master` to `dev-[yourbranch]`. In the case of our example, the line would change to:
+
+  `"johnshopkins/wphub": "dev-bugfix"`
+
+2. Run `composer update johnshopkins/[wptheme]`. 
+
+
+## Deployment
+
+1. Checkout master and pull and changes.
 
   `git checkout master && git pull --tags origin master`
 
-1. **Checkout your branch and merge master into your branch.**
+1. Checkout your branch and merge master into your branch.
 
   `git checkout [yourbranch] && git merge --no-ff master`
 
-1. **Deploy code to staging.**
+1. Deploy code to staging.
 
   `cap staging deploy`
 
-1. **Check staging for any errors.**
+1. Check staging for any errors.
 
-1. **Checkout master and merge your branch in.**
+1. Checkout master and merge your branch in.
 
   `git checkout master && git merge --no-ff [yourbranch]`
 
-1. **Create tag for release.**
+1. Create tag for release.
 
   `git tag -a v1.1.1 -m "Version 1.1.1"`
 
-1. **Push tag to GitHub.**
+1. Push tag to GitHub.
 
   `git push --tags origin master`
 
-1. **Deploy code to production.**
+1. Deploy code to production.
 
   `cap production deploy`
 
-1. **Check production for errors.**
+1. Check production for errors.
 
-1. **Update release info on GitHub, if necessary.** For example, if you want to give the release a meaningful name.
+1. Update release info on GitHub, if necessary. For example, if you want to give the release a meaningful name.
 
