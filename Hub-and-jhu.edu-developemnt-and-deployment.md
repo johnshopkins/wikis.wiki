@@ -2,30 +2,58 @@
 
 1. In the WordPress theme repo ([machado](https://github.com/johnshopkins/machado) or [wphub](https://github.com/johnshopkins/wphub)), create a new branch based on the master branch. For example, if you are working on a bug fix, create a `bugfix` branch:
 
-  `git checkout master && git pull origin master && git checkout -b bugfix`
+  ```bash
+  # switch to master branch
+  git checkout master
+  
+  # fetch all updates
+  git pull --tags origin master
 
-1. Push this new branch to GitHub.
+  # create a new branch
+  git checkout -b bugfix
 
-  `git push origin bugfix`
+  ## push this branch to GitHub
+  git push origin bugfix
+  ```
 
-1. In the base website repository ([jhu.edu](https://github.com/johnshopkins/jhu.edu) or [hub](https://github.com/johnshopkins/hub)), create a new branch based on the master branch. To keep things simple, make it the same name as the new branch on the WordPress repo.
+1. In the base website repo ([jhu.edu](https://github.com/johnshopkins/jhu.edu) or [hub](https://github.com/johnshopkins/hub)), create a new branch based on the master branch. To keep things simple, make it the same name as the new branch on the WordPress repo.
 
-  `git checkout master && git pull origin master && git checkout -b bugfix`
+  ```bash
+  # switch to master branch
+  git checkout master
+  
+  # fetch all updates
+  git pull --tags origin master
+
+  # create a new branch
+  git checkout -b bugfix
+  ```
 
 1. Open `composer.json` and find the line where the version of the WordPress theme is defined. For example, in the Hub's composer.json, this is the correct line:
 
-  `"johnshopkins/wphub": "dev-master"`
+  ```
+   "johnshopkins/wphub": "dev-master"
+  ```
 
 1. Update the branch alias being used from `dev-master` to `dev-[yourbranch]`. In the case of our example, the line would change to:
 
-  `"johnshopkins/wphub": "dev-bugfix"`
+  ```
+  "johnshopkins/wphub": "dev-bugfix"
+  ``
 
-1. Update the Wordpress branch, commit the change to `composer.lock` and push.
+1. Update the Wordpress branch on the main website repo.
 
   ```
+  # update the wordpress package
   composer update johnshopkins/[wptheme]
+
+  # add file to the index
   git add composer.lock
+
+  # commit the change
   git commit -m "Updated theme"
+
+  # push the new branch
   git push origin [yourbranch]
 
 1. Switch back to your WordPress theme and start working.
