@@ -1,3 +1,25 @@
+## New strategy?
+
+- Creating issues
+    - Issues are action items
+    - Bugs should automatically go into GitHub
+    - For less defined issues (like new features, redesigns, etc…), these should be posting in the “Q.” When the issue is more ironed out and specific, those issues can be put into GitHub.
+- Planning
+    - Plan out each release using GitHub milestones and issues
+- Development
+    - master — what is on production
+    - develop — new code that has been thoroughly tested on staging and is ready for merge into master and deployment. This is the staging area for the next deploy.
+    - individual change branches — can be named whatever a developer wants. This is where a developer develops the new feature.
+- Validation
+    - Ensure that the code works as expected
+    - Validation should not be performed by the person who coded it
+- Deployment
+    - Tuesday and Thursday
+    - Deploy in the morning
+    - Tag the release and publish a summary of changes in each release.
+
+
+
 ## Development
 
 1. In the WordPress theme repo ([machado](https://github.com/johnshopkins/machado) or [wphub](https://github.com/johnshopkins/wphub)), pull all changes from the master branch and create a new branch for your changes (I am using `bugfix` for this example).
