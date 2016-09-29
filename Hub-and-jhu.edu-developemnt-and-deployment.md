@@ -7,9 +7,9 @@
 - Planning
     - Plan out each release using GitHub milestones and issues
 - Development
-    - master — what is on production
-    - develop — new code that has been thoroughly tested on staging and is ready for merge into master and deployment. This is the staging area for the next deploy.
-    - individual change branches — can be named whatever a developer wants. This is where a developer develops the new feature.
+    - __master__ — what is on production
+    - __develop__ — new code that has been thoroughly tested on staging and is ready for merge into master and deployment. This is the staging area for the next deploy.
+    - __individual change branches__ — can be named whatever a developer wants. This is where a developer develops the new feature.
 - Validation
     - Ensure that the code works as expected
     - Validation should not be performed by the person who coded it
