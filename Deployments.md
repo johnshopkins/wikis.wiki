@@ -1,5 +1,18 @@
-| Deploy Date | Project | Version | Notes |
-|-------------|---------|---------|-------|
-| TBD | Hub | 2.11 | Added rsync module to drupal to test on production |
-| TBD | Hub API | 1.8 | Added rsync module to drupal to test on production |
-| TBD | Hub | 3.0 | Refresh phase 1 (WordPress changes) |
+## Hub
+
+| Deploy Date |Version | Notes |
+|-------------|---------|-------|
+| TBD | 2.11 | Added rsync module to drupal to test on production |
+| TBD | 3.0 | Refresh phase 1 (WordPress changes) |
+
+## Hub API
+
+| Deploy Date |Version | Notes |
+|-------------|---------|-------|
+| TBD | 1.8 | Added rsync module to drupal to test on production |
+
+## jhu.edu
+
+| Deploy Date |Version | Notes |
+|-------------|---------|-------|
+| TBD | 1.1 | Minor upgrade to rsync plugin |
