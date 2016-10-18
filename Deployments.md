@@ -15,6 +15,6 @@
 
 ## jhu.edu
 
-| Deploy Date |Version | Notes |
-|-------------|---------|-------|
+| Deploy Date | Ready to go | Version | Notes |
+|-------------|-------------|---------|-------|
 | TBD | √ | 1.1 | Minor upgrade to rsync plugin. Does not need to deploy immediately as the code does not add any functionality to production |
