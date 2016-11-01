@@ -9,6 +9,8 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 11/01/16 | √ | 2.11 | Added rsync module to WP to test on production. Ready to deploy. Waiting for IT to add Gearmand and Supervisord to production |
 | 11/03/16 | √ | 2.11.1 | Bugfixes |
 | TBD |   | 3.0 | Refresh phase 1 (WordPress changes) |
+| TBD |   | 3.1 | Refresh phase 2 (Front end changes) |
+| TBD |   | 3.2 | Refresh phase 3 (Cleanup) |
 
 ## Hub API
 
