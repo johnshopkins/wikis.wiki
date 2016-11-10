@@ -18,7 +18,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 |-------------|-------------|---------|-------|
 | 10/18/16 | √ | 2.10.1 | og:url bugfix (added trailing slash to match WP) |
 | 11/01/16 | √ | 1.8 | Added rsync module to drupal to test on production. Ready to deploy. Waiting for IT to add Gearmand and Supervisord to production |
-| 11/10/16 | √ | 1.9 | Disallowed 'consumer' user from accessing the body field |
+| 11/10/16 | √ | 1.8.1 | Disallowed 'consumer' user from accessing the body field |
 
 ## jhu.edu
 
