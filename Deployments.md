@@ -27,3 +27,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 10/27/16 | √ | 1.1 | Minor upgrade to rsync plugin. Updated shared js, scss, and fonts libraries to v1.0. Does not need to deploy immediately as the code does not add any functionality to production |
 | 10/27/16 | √ | 1.1.1 | Fixed security bug https://github.com/johnshopkins/jhu.edu/issues/41 |
 | 11/03/16 | √ | 1.1.2 | Changed ISIS to SIS https://github.com/johnshopkins/jhu.edu/issues/83 |
+| 11/22/16 | √ | 1.2 | Updated uploads sync plugin to use akamai invalidate gearman worker |
