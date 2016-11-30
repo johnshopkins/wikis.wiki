@@ -23,6 +23,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 11/01/16 | √ | 1.8 | Added rsync module to drupal to test on production. Ready to deploy. Waiting for IT to add Gearmand and Supervisord to production |
 | 11/10/16 | √ | 1.8.1 | Disallowed 'consumer' user from accessing the body field |
 | 11/22/16 | √ | 1.9 | Updated uploads sync plugin to use akamai invalidate gearman worker |
+| TBD | √ | 1.10 | All images are now synced in the background |
 
 ## jhu.edu
 
