@@ -10,6 +10,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 11/03/16 | √ | 2.11.1 | Bugfixes |
 | 11/22/16 | √ | 2.12 | Updated uploads sync plugin to use akamai invalidate gearman worker |
 | 11/29/16 | √ | 2.13 | Fixed image filename issue. Updated a couple plugins |
+| 12/6/16  | √ | 2.14 | Moved the majority of our repo fetching to packagist |
 | TBD |   | 3.0 | Refresh phase 1 (WordPress changes) |
 | TBD |   | 3.1 | Refresh phase 2 (Front end changes) |
 | TBD |   | 3.2 | Refresh phase 3 (Cleanup) |
@@ -23,7 +24,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 11/01/16 | √ | 1.8 | Added rsync module to drupal to test on production. Ready to deploy. Waiting for IT to add Gearmand and Supervisord to production |
 | 11/10/16 | √ | 1.8.1 | Disallowed 'consumer' user from accessing the body field |
 | 11/22/16 | √ | 1.9 | Updated uploads sync plugin to use akamai invalidate gearman worker |
-| TBD | √ | 1.10 | All images are now synced in the background. Modification of robots.txt |
+| 12/6/16 | √ | 1.10 | All images are now synced in the background. Modification of robots.txt. Moved the majority of our repo fetching to packagist |
 
 ## jhu.edu
 
@@ -33,3 +34,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 10/27/16 | √ | 1.1.1 | Fixed security bug https://github.com/johnshopkins/jhu.edu/issues/41 |
 | 11/03/16 | √ | 1.1.2 | Changed ISIS to SIS https://github.com/johnshopkins/jhu.edu/issues/83 |
 | 11/22/16 | √ | 1.2 | Updated uploads sync plugin to use akamai invalidate gearman worker |
+| 12/6/16 | √ | 1.3 | Moved the majority of our repo fetching to packagist |
