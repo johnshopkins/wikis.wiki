@@ -34,4 +34,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 10/27/16 | √ | 1.1.1 | Fixed security bug https://github.com/johnshopkins/jhu.edu/issues/41 |
 | 11/03/16 | √ | 1.1.2 | Changed ISIS to SIS https://github.com/johnshopkins/jhu.edu/issues/83 |
 | 11/22/16 | √ | 1.2 | Updated uploads sync plugin to use akamai invalidate gearman worker |
-| 12/6/16 | √ | 1.3 | Moved the majority of our repo fetching to packagist |
+| 12/2/16 | √ | 1.3 | Moved the majority of our repo fetching to packagist. Fixed SASS math evaluation bug |
