@@ -22,81 +22,61 @@
 
 ## Development
 
-1. In the base website repo ([jhu.edu](https://github.com/johnshopkins/jhu.edu) or [hub](https://github.com/johnshopkins/hub)), pull all changes from the master branch and create a new branch for your changes. To keep things simple, make it the same name as the branch you just created in the WordPress repo.
+1. Pull all changes from the develop branch and create a new branch for your changes. If you are working on a bugfix, base your branch off the master branch.
 
   ```bash
-  # switch to master branch
-  git checkout master
-  
-  # pull all updates
-  git pull --tags origin master
+  # regular development
+  git checkout develop
+  git pull --tags origin develop
+  git checkout -b new-feature
 
-  # create a new branch
+  # bugfix
+  git checkout master
+  git pull --tags origin master
   git checkout -b bugfix
   ```
 
-1. Open `composer.json` and find the line where the version of the WordPress theme is defined. For example, in the Hub's composer.json, this is the correct line:
+1. Deploy code to staging for testing.
+
+  `cap staging deploy`
+
+1. When your changes are ready and tested, merge your changes into develop.
 
   ```bash
-   "johnshopkins/wphub": "dev-master"
+  git checkout develop
+  git pull origin develop
+  git merge --no-ff new-feature
+  git push origin develop
   ```
-
-1. Update the branch alias from `dev-master` to `dev-[yourbranch]`. In the case of our example, the line would change to:
-
-  ```bash
-  "johnshopkins/wphub": "dev-bugfix"
-  ```
-
-1. Update the Wordpress theme package on the main website repo.
-
-  ```bash
-  # update the wordpress package
-  composer update johnshopkins/[wptheme]
-
-  # add file to the index
-  git add .
-
-  # commit the change
-  git commit -m "Updated theme"
-
-  # push the new branch
-  git push origin [yourbranch]
-  ```
-
-1. Switch back to your WordPress theme and start working.
 
 
 ## Deployment
 
-1. Checkout master and pull and changes.
+1. Checkout master, pull any changes and merge develop in.
 
-  `git checkout master && git pull --tags origin master`
-
-1. Checkout your branch and merge master into your branch.
-
-  `git checkout [yourbranch] && git merge --no-ff master`
-
-1. Deploy code to staging.
-
-  `cap staging deploy`
-
-1. Check staging for any errors.
-
-1. Checkout master and merge your branch in.
-
-  `git checkout master && git merge --no-ff [yourbranch]`
+  ```
+  git checkout master
+  git pull origin master
+  git merge --no-ff develop
+  ```
 
 1. Create tag for release.
 
-  `git tag -a v1.1.1 -m "Version 1.1.1"`
+  ```
+  git tag -a v1.1.1 -m "Version 1.1.1"
+  ```
 
 1. Push tag to GitHub.
 
-  `git push --tags origin master`
+  ```
+  git push --tags origin master
+  ```
 
 1. Deploy code to production.
 
-  `cap production deploy`
+  ```
+  cap production deploy
+  ```
 
 1. Check production for errors.
 
