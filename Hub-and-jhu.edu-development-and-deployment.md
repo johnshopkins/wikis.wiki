@@ -22,22 +22,6 @@
 
 ## Development
 
-1. In the WordPress theme repo ([machado](https://github.com/johnshopkins/machado) or [wphub](https://github.com/johnshopkins/wphub)), pull all changes from the master branch and create a new branch for your changes (I am using `bugfix` for this example).
-
-  ```bash
-  # switch to master branch
-  git checkout master
-  
-  # pull all updates
-  git pull origin master
-
-  # create a new branch
-  git checkout -b bugfix
-
-  # push this branch to GitHub
-  git push origin bugfix
-  ```
-
 1. In the base website repo ([jhu.edu](https://github.com/johnshopkins/jhu.edu) or [hub](https://github.com/johnshopkins/hub)), pull all changes from the master branch and create a new branch for your changes. To keep things simple, make it the same name as the branch you just created in the WordPress repo.
 
   ```bash
