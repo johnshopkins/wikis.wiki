@@ -11,8 +11,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 11/22/16 | √ | 2.12 | Updated uploads sync plugin to use akamai invalidate gearman worker |
 | 11/29/16 | √ | 2.13 | Fixed image filename issue. Updated a couple plugins |
 | 12/8/16  | √ | 2.14 | Moved the majority of our repo fetching to packagist. Replaced replaced president's photo on for media downloads page and updated CSS for the new row layout. |
-| 12/13/16 | √ | 2.14.1 | Fixed GSA bug |
-| TBD | √ | 2.14.2 | Updated secrets with new Akamai apache account |
+| 12/13/16 | √ | 2.14.1 | Fixed GSA bug. Updated secrets with new Akamai apache account. |
 | TBD |   | 3.0 | Refresh phase 1 (WordPress changes) |
 | TBD |   | 3.1 | Refresh phase 2 (Front end changes) |
 | TBD |   | 3.2 | Refresh phase 3 (Cleanup) |
@@ -27,7 +26,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 11/10/16 | √ | 1.8.1 | Disallowed 'consumer' user from accessing the body field |
 | 11/22/16 | √ | 1.9 | Updated uploads sync plugin to use akamai invalidate gearman worker |
 | 12/8/16 | √ | 1.10 | All images are now synced in the background. Modification of robots.txt. Moved the majority of our repo fetching to packagist. Added google webmaster tools verification file. |
-| TBD | √ | 1.11.2 | Updated secrets with new Akamai apache account |
+| 12/13/16 | √ | 1.11.2 | Updated secrets with new Akamai apache account |
 
 ## jhu.edu
 
@@ -38,4 +37,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 11/03/16 | √ | 1.1.2 | Changed ISIS to SIS https://github.com/johnshopkins/jhu.edu/issues/83 |
 | 11/22/16 | √ | 1.2 | Updated uploads sync plugin to use akamai invalidate gearman worker |
 | 12/2/16 | √ | 1.3 | Moved the majority of our repo fetching to packagist. Fixed SASS math evaluation bug |
-| TBD | √ | 1.3.1 | Updated secrets with new Akamai apache account |
+| 12/13/16 | √ | 1.3.1 | Updated secrets with new Akamai apache account |
