@@ -12,8 +12,8 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 11/29/16 | √ | 2.13 | Fixed image filename issue. Updated a couple plugins |
 | 12/8/16  | √ | 2.14 | Moved the majority of our repo fetching to packagist. Replaced replaced president's photo on for media downloads page and updated CSS for the new row layout. |
 | 12/13/16 | √ | 2.14.1 | Fixed GSA bug. Updated secrets with new Akamai apache account. |
-| TBD |   | 3.0 | Refresh phase 1 (WordPress changes) |
-| TBD |   | 3.1 | Refresh phase 2 (Front end changes) |
+| 1/10/16 | √  | 3.0 | Refresh phase 1 (WordPress changes) |
+| 1/12/16 | √  | 3.1 | Refresh phase 2 (Front end changes) |
 | TBD |   | 3.2 | Refresh phase 3 (Cleanup) |
 
 
