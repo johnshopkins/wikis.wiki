@@ -28,6 +28,8 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 12/8/16 | √ | 1.10 | All images are now synced in the background. Modification of robots.txt. Moved the majority of our repo fetching to packagist. Added google webmaster tools verification file. |
 | 12/13/16 | √ | 1.11.2 | Updated secrets with new Akamai apache account |
 | 1/12/17 | √ | 1.12 | Changes needed for refresh |
+| 1/17/17 | √ | 1.13 | Drupal core and modules update |
+| 1/17/17 | √ | 1.14 | Addition of content locking module |
 
 ## jhu.edu
 
