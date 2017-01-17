@@ -14,7 +14,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 12/13/16 | √ | 2.14.1 | Fixed GSA bug. Updated secrets with new Akamai apache account. |
 | 1/10/17 | √  | 3.0 | Refresh phase 1 (WordPress changes) |
 | 1/12/17 | √  | 3.1 | Refresh phase 2 (Front end changes) |
-| 1/17/17 | √  | 3.1.1 | Added announcement headline template |
+| 1/17/17 | √  | 3.1.1-6 | Various bugfixes on the refresh |
 | TBD |   | 3.2 | Refresh phase 3 (Cleanup) |
 
 
