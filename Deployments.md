@@ -31,6 +31,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 1/12/17 | √ | 1.12 | Changes needed for refresh |
 | 1/17/17 | √ | 1.13 | Drupal core and modules update |
 | 1/17/17 | √ | 1.14 | Addition of content locking module |
+| 1/26/17 | √ | 1.15 | Addition of disable field module |
 
 ## jhu.edu
 
