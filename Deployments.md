@@ -12,10 +12,11 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 11/29/16 | 2.13 | Fixed image filename issue. Updated a couple plugins |
 | 12/8/16  | 2.14 | Moved the majority of our repo fetching to packagist. Replaced replaced president's photo on for media downloads page and updated CSS for the new row layout. |
 | 12/13/16 | 2.14.1 | Fixed GSA bug. Updated secrets with new Akamai apache account. |
-| 1/10/17 | √  | 3.0 | Refresh phase 1 (WordPress changes) |
-| 1/12/17 | √  | 3.1 | Refresh phase 2 (Front end changes) |
-| 1/17/17 | √  | 3.1.1-6 | Various bugfixes on the refresh |
-| TBD |   | 3.2 | Refresh phase 3 (Cleanup) |
+| 1/10/17 | 3.0 | Refresh phase 1 (WordPress changes) |
+| 1/12/17 | 3.1 | Refresh phase 2 (Front end changes) |
+| 1/17/17 | 3.1.1-6 | Various bugfixes on the refresh |
+| 1/31/17 | 3.2 | Securing AJAX requests |
+| TBD |   | TBD | Refresh phase 3 (Cleanup) |
 
 
 ## Hub API
@@ -32,6 +33,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 1/17/17 | 1.13 | Drupal core and modules update |
 | 1/17/17 | 1.14 | Addition of content locking module |
 | 1/26/17 | 1.15 | Addition of disable field module |
+| 1/31/17 | 3.2 | Securing AJAX requests |
 
 ## jhu.edu
 
