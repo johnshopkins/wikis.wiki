@@ -2,16 +2,16 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 
 ## Hub
 
-| Deploy Date | Tested      | Version | Notes |
-|-------------|-------------|---------|-------|
-| 10/18/16 | √ | 2.10.1 | Submit announcement form bugfix |
-| 10/20/16 | √ | 2.10.2| Disqus comment count bugfix |
-| 11/01/16 | √ | 2.11 | Added rsync module to WP to test on production. Ready to deploy. Waiting for IT to add Gearmand and Supervisord to production |
-| 11/03/16 | √ | 2.11.1 | Bugfixes |
-| 11/22/16 | √ | 2.12 | Updated uploads sync plugin to use akamai invalidate gearman worker |
-| 11/29/16 | √ | 2.13 | Fixed image filename issue. Updated a couple plugins |
-| 12/8/16  | √ | 2.14 | Moved the majority of our repo fetching to packagist. Replaced replaced president's photo on for media downloads page and updated CSS for the new row layout. |
-| 12/13/16 | √ | 2.14.1 | Fixed GSA bug. Updated secrets with new Akamai apache account. |
+| Deploy Date | Version | Notes |
+|-------------|---------|-------|
+| 10/18/16 | 2.10.1 | Submit announcement form bugfix |
+| 10/20/16 | 2.10.2| Disqus comment count bugfix |
+| 11/01/16 | 2.11 | Added rsync module to WP to test on production. Ready to deploy. Waiting for IT to add Gearmand and Supervisord to production |
+| 11/03/16 | 2.11.1 | Bugfixes |
+| 11/22/16 | 2.12 | Updated uploads sync plugin to use akamai invalidate gearman worker |
+| 11/29/16 | 2.13 | Fixed image filename issue. Updated a couple plugins |
+| 12/8/16  | 2.14 | Moved the majority of our repo fetching to packagist. Replaced replaced president's photo on for media downloads page and updated CSS for the new row layout. |
+| 12/13/16 | 2.14.1 | Fixed GSA bug. Updated secrets with new Akamai apache account. |
 | 1/10/17 | √  | 3.0 | Refresh phase 1 (WordPress changes) |
 | 1/12/17 | √  | 3.1 | Refresh phase 2 (Front end changes) |
 | 1/17/17 | √  | 3.1.1-6 | Various bugfixes on the refresh |
@@ -20,27 +20,27 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 
 ## Hub API
 
-| Deploy Date | Tested      | Version | Notes |
-|-------------|-------------|---------|-------|
-| 10/18/16 | √ | 2.10.1 | og:url bugfix (added trailing slash to match WP) |
-| 11/01/16 | √ | 1.8 | Added rsync module to drupal to test on production. Ready to deploy. Waiting for IT to add Gearmand and Supervisord to production |
-| 11/10/16 | √ | 1.8.1 | Disallowed 'consumer' user from accessing the body field |
-| 11/22/16 | √ | 1.9 | Updated uploads sync plugin to use akamai invalidate gearman worker |
-| 12/8/16 | √ | 1.10 | All images are now synced in the background. Modification of robots.txt. Moved the majority of our repo fetching to packagist. Added google webmaster tools verification file. |
-| 12/13/16 | √ | 1.11.2 | Updated secrets with new Akamai apache account |
-| 1/12/17 | √ | 1.12 | Changes needed for refresh |
-| 1/17/17 | √ | 1.13 | Drupal core and modules update |
-| 1/17/17 | √ | 1.14 | Addition of content locking module |
-| 1/26/17 | √ | 1.15 | Addition of disable field module |
+| Deploy Date | Version | Notes |
+|-------------|---------|-------|
+| 10/18/16 | 2.10.1 | og:url bugfix (added trailing slash to match WP) |
+| 11/01/16 | 1.8 | Added rsync module to drupal to test on production. Ready to deploy. Waiting for IT to add Gearmand and Supervisord to production |
+| 11/10/16 | 1.8.1 | Disallowed 'consumer' user from accessing the body field |
+| 11/22/16 | 1.9 | Updated uploads sync plugin to use akamai invalidate gearman worker |
+| 12/8/16 | 1.10 | All images are now synced in the background. Modification of robots.txt. Moved the majority of our repo fetching to packagist. Added google webmaster tools verification file. |
+| 12/13/16 | 1.11.2 | Updated secrets with new Akamai apache account |
+| 1/12/17 | 1.12 | Changes needed for refresh |
+| 1/17/17 | 1.13 | Drupal core and modules update |
+| 1/17/17 | 1.14 | Addition of content locking module |
+| 1/26/17 | 1.15 | Addition of disable field module |
 
 ## jhu.edu
 
-| Deploy Date | Tested      | Version | Notes |
-|-------------|-------------|---------|-------|
-| 10/27/16 | √ | 1.1 | Minor upgrade to rsync plugin. Updated shared js, scss, and fonts libraries to v1.0. Does not need to deploy immediately as the code does not add any functionality to production |
-| 10/27/16 | √ | 1.1.1 | Fixed security bug https://github.com/johnshopkins/jhu.edu/issues/41 |
-| 11/03/16 | √ | 1.1.2 | Changed ISIS to SIS https://github.com/johnshopkins/jhu.edu/issues/83 |
-| 11/22/16 | √ | 1.2 | Updated uploads sync plugin to use akamai invalidate gearman worker |
-| 12/2/16 | √ | 1.3 | Moved the majority of our repo fetching to packagist. Fixed SASS math evaluation bug |
-| 12/13/16 | √ | 1.3.1 | Updated secrets with new Akamai apache account |
-| 1/25/16 | √ | 1.4 | Swapped Resty library for Guzzle |
+| Deploy Date | Version | Notes |
+|-------------|---------|-------|
+| 10/27/16 | 1.1 | Minor upgrade to rsync plugin. Updated shared js, scss, and fonts libraries to v1.0. Does not need to deploy immediately as the code does not add any functionality to production |
+| 10/27/16 | 1.1.1 | Fixed security bug https://github.com/johnshopkins/jhu.edu/issues/41 |
+| 11/03/16 | 1.1.2 | Changed ISIS to SIS https://github.com/johnshopkins/jhu.edu/issues/83 |
+| 11/22/16 | 1.2 | Updated uploads sync plugin to use akamai invalidate gearman worker |
+| 12/2/16 | 1.3 | Moved the majority of our repo fetching to packagist. Fixed SASS math evaluation bug |
+| 12/13/16 | 1.3.1 | Updated secrets with new Akamai apache account |
+| 1/25/16 | 1.4 | Swapped Resty library for Guzzle |
