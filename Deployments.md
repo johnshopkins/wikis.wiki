@@ -15,7 +15,8 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 1/10/17 | 3.0 | Refresh phase 1 (WordPress changes) |
 | 1/12/17 | 3.1 | Refresh phase 2 (Front end changes) |
 | 1/17/17 | 3.1.1-6 | Various bugfixes on the refresh |
-| 1/31/17 | 3.2 | Securing AJAX requests |
+| 1/31/17 | 3.2 | Securing AJAX requests, DB cleanup, twitter, bitly, event headline fix, recent content append fade in |
+| 2/2/17 | 3.3 | Pullquote role styles |
 | TBD |   | TBD | Refresh phase 3 (Cleanup) |
 
 
@@ -33,7 +34,8 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 1/17/17 | 1.13 | Drupal core and modules update |
 | 1/17/17 | 1.14 | Addition of content locking module |
 | 1/26/17 | 1.15 | Addition of disable field module |
-| 1/31/17 | 3.2 | Securing AJAX requests |
+| 1/31/17 | 3.2 | Securing AJAX requests, bitly |
+| 2/2/17 | 3.3 | Role attribute on pullquote shortcode |
 
 ## jhu.edu
 
