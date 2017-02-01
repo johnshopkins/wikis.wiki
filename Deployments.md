@@ -18,7 +18,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 1/31/17 | 3.2 | Securing AJAX requests, DB cleanup, twitter, bitly, event headline fix, recent content append fade in |
 | 1/31/17 | 3.2.1 | Removed nonce validation -- doesn't work the majority of the time |
 | 1/31/17 | 3.2.2 | Recaptcha fix |
-| 2/2/17 | 3.3 | Pullquote role styles |
+| 2/2/17 | 3.3 | Pullquote role styles, added some analytics, removed duplicate social media API requests |
 | TBD |   | TBD | Refresh phase 3 (Cleanup) |
 
 
@@ -38,7 +38,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 1/26/17 | 1.15 | Addition of disable field module |
 | 1/31/17 | 1.16 | Securing AJAX requests, bitly script, shorturl module |
 | 1/31/17 | 1.16.1 | Added short_url to API requests payloads |
-| 2/2/17 | 1.17 | Role attribute on pullquote shortcode |
+| 2/2/17 | 1.17 | Role attribute on pullquote shortcode, removed XML support, announcement email date validation |
 
 ## jhu.edu
 
