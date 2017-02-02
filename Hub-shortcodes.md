@@ -75,13 +75,14 @@ Displays a pullquote within bodycopy.
 _Example:_
 
 ```html
-[pullquote cite="John Doe"]
+[pullquote cite="John Doe" role="Johns Hopkins School of Medicine"]
   Text in the pullquote
 [/pullquote]
 ```
 
 #### Parameters
 * **`cite`** : Attribute the quote to this person.
+* **`role`** : Title/role of the person.
 * **`text`** : __Required.__ Quote text.
 
 
