@@ -19,7 +19,6 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 1/31/17 | 3.2.1 | Removed nonce validation -- doesn't work the majority of the time |
 | 1/31/17 | 3.2.2 | Recaptcha fix |
 | 2/2/17 | 3.3 | Pullquote role styles, added some analytics, removed duplicate social media API requests |
-| TBD |   | TBD | Refresh phase 3 (Cleanup) |
 
 
 ## Hub API
