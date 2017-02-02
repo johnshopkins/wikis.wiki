@@ -67,7 +67,7 @@ Adds a new section within bodycopy.
 Displays a pullquote within bodycopy.
 
 ```html
-[pullquote cite="{cite"}" role="{role}"]
+[pullquote cite="{cite}" role="{role}"]
   {text}
 [/pullquote]
 ```
