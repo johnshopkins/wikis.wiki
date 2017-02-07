@@ -20,6 +20,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 1/31/17 | 3.2.2 | Recaptcha fix |
 | 2/2/17 | 3.3 | Pullquote role styles, added some analytics, removed duplicate social media API requests |
 | 2/3/17 | 3.3.1 | Fixed classifieds page |
+| 2/7/17 | 3.4 | Updated ACF |
 
 
 ## Hub API
