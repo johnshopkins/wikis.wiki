@@ -54,3 +54,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 12/2/16 | 1.3 | Moved the majority of our repo fetching to packagist. Fixed SASS math evaluation bug |
 | 12/13/16 | 1.3.1 | Updated secrets with new Akamai apache account |
 | 1/25/16 | 1.4 | Swapped Resty library for Guzzle |
+| 3/2/16 | 1.5 | Backend cleanup |
