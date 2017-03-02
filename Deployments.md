@@ -25,6 +25,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 2/14/17 | 3.6 | Upgraded twig, comment button at bottom of article, slimmed down publication homepage |
 | 2/23/17 | 3.7 | Upgrade to jQuery 3, pagination fix, removal of JavaScript from recent content module |
 | 3/2/17 | 3.8 | Minor changes to submit event form and CSS |
+| 3/2/17 | 3.9 | Added at work find it fast module in WP admin |
 
 
 ## Hub API
