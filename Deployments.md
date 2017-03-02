@@ -45,6 +45,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 1/31/17 | 1.16.1 | Added short_url to API requests payloads |
 | 2/2/17 | 1.17 | Role attribute on pullquote shortcode, removed XML support, announcement email date validation |
 | 2/8/17 | 1.18 | Removed duplicate anchor tags around linked image embeds, removed paragraph tags from around all embeds |
+| 2/14/17 | 1.19 | Modified shortcode regex to include surrounding <a> and <p> tags |
 
 ## jhu.edu
 
