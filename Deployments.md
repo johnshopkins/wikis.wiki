@@ -22,6 +22,8 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 2/3/17 | 3.3.1 | Fixed classifieds page |
 | 2/7/17 | 3.4 | Updated ACF |
 | 2/8/17 | 3.5 | Added comments to end of articles, cache 404s for 10 seconds |
+| 2/23/17 | 3.7 | Upgrade to jQuery 3, pagination fix, removal of JavaScript from recent content module |
+| 3/2/17 | 3.8 | Minor changes to submit event form and CSS |
 
 
 ## Hub API
