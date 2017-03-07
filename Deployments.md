@@ -26,6 +26,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 2/23/17 | 3.7 | Upgrade to jQuery 3, pagination fix, removal of JavaScript from recent content module |
 | 3/2/17 | 3.8 | Minor changes to submit event form and CSS |
 | 3/2/17 | 3.9 | Added at work find it fast module in WP admin |
+| 3/9/17 | 3.10 | Restored magazine templates |
 
 
 ## Hub API
@@ -47,6 +48,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 2/2/17 | 1.17 | Role attribute on pullquote shortcode, removed XML support, announcement email date validation |
 | 2/8/17 | 1.18 | Removed duplicate anchor tags around linked image embeds, removed paragraph tags from around all embeds |
 | 2/14/17 | 1.19 | Modified shortcode regex to include surrounding <a> and <p> tags |
+| 3/9/17 | 1.20 | Added editor info to publication info on articles, added new magazine department |
 
 ## jhu.edu
 
