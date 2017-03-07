@@ -26,7 +26,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 2/23/17 | 3.7 | Upgrade to jQuery 3, pagination fix, removal of JavaScript from recent content module |
 | 3/2/17 | 3.8 | Minor changes to submit event form and CSS |
 | 3/2/17 | 3.9 | Added at work find it fast module in WP admin |
-| 3/9/17 | 3.10 | Restored magazine templates |
+| 3/9/17 | 3.10 | Restored magazine templates, updated WordPress |
 
 
 ## Hub API
@@ -60,6 +60,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 11/22/16 | 1.2 | Updated uploads sync plugin to use akamai invalidate gearman worker |
 | 12/2/16 | 1.3 | Moved the majority of our repo fetching to packagist. Fixed SASS math evaluation bug |
 | 12/13/16 | 1.3.1 | Updated secrets with new Akamai apache account |
-| 1/25/16 | 1.4 | Swapped Resty library for Guzzle |
-| 3/2/16 | 1.5 | Backend cleanup |
-| 3/7/16 | 1.5.1 | Guzzle, no HTTPS on orign-beta1 bugfix |
+| 1/25/17 | 1.4 | Swapped Resty library for Guzzle |
+| 3/2/17 | 1.5 | Backend cleanup |
+| 3/7/17 | 1.5.1 | Guzzle, no HTTPS on orign-beta1 bugfix |
+| 3/9/17 | 1.6 | Updated WordPress |
