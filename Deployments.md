@@ -49,6 +49,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 2/8/17 | 1.18 | Removed duplicate anchor tags around linked image embeds, removed paragraph tags from around all embeds |
 | 2/14/17 | 1.19 | Modified shortcode regex to include surrounding <a> and <p> tags |
 | 3/9/17 | 1.20 | Added editor info to publication info on articles, added new magazine department |
+| 3/14/17 | 1.21 | Removed Resty, misc cleanup, img_shortcode_usage module |
 
 ## jhu.edu
 
