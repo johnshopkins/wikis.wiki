@@ -28,6 +28,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 3/2/17 | 3.9 | Added at work find it fast module in WP admin |
 | 3/9/17 | 3.10 | Restored magazine templates, updated WordPress |
 | 3/16/17 | 3.11 | Minor changes to accompany changes in the API |
+| 3/23/17 | 3.12 | Minor changes to CSS and templates |
 
 
 ## Hub API
