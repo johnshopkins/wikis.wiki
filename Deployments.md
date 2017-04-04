@@ -29,6 +29,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 3/9/17 | 3.10 | Restored magazine templates, updated WordPress |
 | 3/16/17 | 3.11 | Minor changes to accompany changes in the API |
 | 3/23/17 | 3.12 | Minor changes to CSS and templates |
+| 4/4/17 | 3.14 | To AWS ES |
 
 
 ## Hub API
@@ -52,6 +53,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 2/14/17 | 1.19 | Modified shortcode regex to include surrounding <a> and <p> tags |
 | 3/9/17 | 1.20 | Added editor info to publication info on articles, added new magazine department |
 | 3/16/17 | 1.21 | Removed Resty, misc cleanup, img_shortcode_usage module, markdown parsing of image captions |
+| 4/4/17 | 1.22 | To AWS ES |
 
 
 ## jhu.edu
