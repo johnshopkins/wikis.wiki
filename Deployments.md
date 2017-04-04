@@ -69,3 +69,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 3/7/17 | 1.5.1 | Guzzle, no HTTPS on orign-beta1 bugfix |
 | 3/9/17 | 1.6 | Updated WordPress |
 | 3/16/17| 1.7 | Content type audit, removed elasticsearch results from search page sidebar, fixed GSA search pagination |
+| 4/4/17 | 1.8 | To AWS ES |
