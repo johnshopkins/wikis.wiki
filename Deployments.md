@@ -55,7 +55,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 3/9/17 | 1.20 | Added editor info to publication info on articles, added new magazine department |
 | 3/16/17 | 1.21 | Removed Resty, misc cleanup, img_shortcode_usage module, markdown parsing of image captions |
 | 4/4/17 | 1.22 | To AWS ES |
-| 4/11/17 | 1.22.1 | DB backup fix |
+| 4/11/17 | 1.22.2 | DB backup fix |
 
 
 ## jhu.edu
