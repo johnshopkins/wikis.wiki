@@ -74,4 +74,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 3/9/17 | 1.6 | Updated WordPress |
 | 3/16/17| 1.7 | Content type audit, removed elasticsearch results from search page sidebar, fixed GSA search pagination |
 | 4/4/17 | 1.8 | To AWS ES |
-| 4/11/17 | 1.8.1 | DB backup fix |
+| 4/11/17 | 1.8.3 | DB backup fix |
