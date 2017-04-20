@@ -78,3 +78,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 4/13/17 | 1.8.4 | Event date bugfix |
 | 4/18/17 | 1.9 | Accessibility |
 | 4/19/17 | 1.9.1 | Accessibility bugfix (some css missing) |
+| 4/20/17 | 1.9.2 | Accessibility bugfix (missing .visuallyhidden class) |
