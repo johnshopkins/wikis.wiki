@@ -31,6 +31,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 3/23/17 | 3.12 | Minor changes to CSS and templates |
 | 4/4/17 | 3.14 | To AWS ES |
 | 4/11/17 | 3.14.1 | DB backup fix |
+| 4/25/17 | 3.15 | Locked libraries to tag, spam detector script |
 
 
 ## Hub API
@@ -56,6 +57,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 3/16/17 | 1.21 | Removed Resty, misc cleanup, img_shortcode_usage module, markdown parsing of image captions |
 | 4/4/17 | 1.22 | To AWS ES |
 | 4/11/17 | 1.22.2 | DB backup fix |
+| 4/25/17 | 1.23 | Locked libraries to tag |
 
 
 ## jhu.edu
@@ -79,3 +81,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 4/18/17 | 1.9 | Accessibility |
 | 4/19/17 | 1.9.1 | Accessibility bugfix (some css missing) |
 | 4/20/17 | 1.9.2 | Accessibility bugfix (missing .visuallyhidden class) |
+| 4/25/17 | 1.10 | Locked libraries to tag |
