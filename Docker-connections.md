@@ -1,7 +1,7 @@
 ## 10x2020progress.jhu.edu
 
-* __Test__: cifs://ewsdockerdfs01.win.ad.jhu.edu/ewsdocker$/test_docker_cluster1/sites/shared-10x2020multisite_test/root
-* __Production__: cifs://ewsdockerdfs01.win.ad.jhu.edu/ewsdocker$/production_docker_cluster1/sites/shared-10x2020multisite_prod/root
+* __Test__: cifs://ewsdockerdfs01.win.ad.jhu.edu/ewsdocker$/test_docker_cluster1/sites/shared-10x2020progress_test/root
+* __Production__: cifs://ewsdockerdfs01.win.ad.jhu.edu/ewsdocker$/production_docker_cluster1/sites/shared-10x2020progress_prod/root
 
 
 ## accessibility.jhu.edu
@@ -12,8 +12,8 @@
 
 ## brand.jhu.edu
 
-* __Test__: cifs://ewsdockerdfs01.win.ad.jhu.edu/ewsdocker$/test_docker_cluster1/sites/shared-jhuassets_test/root
-* __Production__: cifs://ewsdockerdfs01.win.ad.jhu.edu/ewsdocker$/production_docker_cluster1/sites/shared-jhuassets_prod/root
+* __Test__: cifs://ewsdockerdfs01.win.ad.jhu.edu/ewsdocker$/test_docker_cluster1/sites/shared-brand_test/root
+* __Production__: cifs://ewsdockerdfs01.win.ad.jhu.edu/ewsdocker$/production_docker_cluster1/sites/shared-brand_prod/root
 
 
 ## commencement.jhu.edu
