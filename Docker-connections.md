@@ -28,6 +28,12 @@
 * __Production__: cifs://ewsdockerdfs01/ewsdocker$/production_docker_cluster1/sites/shared-community_prod/root
 
 
+## diversity.jhu.edu
+
+* __Test__: cifs://ewsdockerdfs01/ewsdocker$/test_docker_cluster1/sites/shared-diversity_test/root
+* __Production__: cifs://ewsdockerdfs01/ewsdocker$/production_docker_cluster1/sites/shared-diversity_prod/root
+
+
 ## gazette.jhu.edu
 
 * __Test__: cifs://ewsdockerdfs01/ewsdocker$/test_docker_cluster1/sites/shared-gazette_test/root
@@ -49,4 +55,3 @@
 
 * __Test__: cifs://ewsdockerdfs01/ewsdocker$/test_docker_cluster1/sites/shared-releases_test/root
 * __Production__: cifs://ewsdockerdfs01/ewsdocker$/production_docker_cluster1/sites/shared-releases_prod/root
-
