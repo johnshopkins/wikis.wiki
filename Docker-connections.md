@@ -45,6 +45,12 @@
 * __Production__: cifs://ewsdockerdfs01/ewsdocker$/production_docker_cluster1/sites/shared-hopkinslocal_prod/root
 
 
+## magazine.jhu.edu
+
+* __Test__: 
+* __Production__: 
+
+
 ## president.jhu.edu
 
 * __Test__: cifs://ewsdockerdfs01/ewsdocker$/test_docker_cluster1/sites/shared-president_test/root
@@ -55,3 +61,9 @@
 
 * __Test__: cifs://ewsdockerdfs01/ewsdocker$/test_docker_cluster1/sites/shared-releases_test/root
 * __Production__: cifs://ewsdockerdfs01/ewsdocker$/production_docker_cluster1/sites/shared-releases_prod/root
+
+
+## umagazinology.jhu.edu
+
+* __Test__: 
+* __Production__: 
