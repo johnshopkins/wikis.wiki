@@ -32,6 +32,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 4/4/17 | 3.14 | To AWS ES |
 | 4/11/17 | 3.14.1 | DB backup fix |
 | 4/25/17 | 3.15 | Locked libraries to tag, spam detector script |
+| 4/27/17 | 3.16 | Updated ACF |
 
 
 ## Hub API
