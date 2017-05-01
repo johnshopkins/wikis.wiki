@@ -33,6 +33,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 4/11/17 | 3.14.1 | DB backup fix |
 | 4/25/17 | 3.15 | Locked libraries to tag, spam detector script |
 | 4/27/17 | 3.16 | Updated ACF |
+| 4/30/17 | 4.0 | Akamai |
 
 
 ## Hub API
@@ -59,6 +60,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 4/4/17 | 1.22 | To AWS ES |
 | 4/11/17 | 1.22.2 | DB backup fix |
 | 4/25/17 | 1.23 | Locked libraries to tag |
+| 4/30/17 | 2.0 | Akamai |
 
 
 ## jhu.edu
