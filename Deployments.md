@@ -36,6 +36,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 4/30/17 | 4.0 | Akamai |
 | 5/2/17 | 4.1| Removed lingering 'beta' stuff |
 | 5/4/17 | 4.2 | Added logging to http-exchange |
+| 5/4/17 | 4.2.1 | Classifieds bugfix |
 
 
 ## Hub API
