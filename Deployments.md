@@ -37,6 +37,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 5/2/17 | 4.1| Removed lingering 'beta' stuff |
 | 5/4/17 | 4.2 | Added logging to http-exchange |
 | 5/4/17 | 4.2.1 | Classifieds bugfix |
+| 5/8/17 | 4.3 | cURL logging, HTTP worker DI |
 
 
 ## Hub API
