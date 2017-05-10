@@ -94,3 +94,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 4/25/17 | 1.10 | Locked libraries to tag |
 | 5/1/17 | 1.10.1 | Bugfix |
 | 5/4/17 | 1.11 | Added logging to http-exchange |
+| 5/10/17 | 1.12 | Updated http-exchange for more detailed logging |
