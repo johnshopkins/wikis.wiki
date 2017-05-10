@@ -39,6 +39,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 5/4/17 | 4.2.1 | Classifieds bugfix |
 | 5/8/17 | 4.3 | cURL logging, HTTP worker DI |
 | 5/9/17 | 4.4 | Switch from cURL to PHP streams |
+| 5/10/17 | 4.5 | Switched back to cURL, logged only requests that resulted in an error |
 
 
 ## Hub API
