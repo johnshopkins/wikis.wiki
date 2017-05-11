@@ -60,9 +60,9 @@ _Note: Keep in mind that the `caption` and `credit` options of this shortcode sh
 * **`caption_override`**: Image caption. Use _only_ if you need to override the caption on the image object.
 
 #### Examples
-* [Class Notes](https://hub.jhu.edu/magazine/2012/fall/class-notes/)
-* [Suddenly, a dodgeball game breaks out](https://hub.jhu.edu/2013/01/09/wrestling-dodgeball/)
-
+* [square, left-aligned](https://hub.jhu.edu/2016/06/22/ebola-suit-improvements-cbid-dupont/)
+* [medium, left- and right-aligned](https://hub.jhu.edu/2016/06/01/margaret-brent-school-single-carrot-theatre/)
+* [full width](https://hub.jhu.edu/2013/01/09/wrestling-dodgeball/)
 
 
 
@@ -106,8 +106,8 @@ Displays a pullquote within bodycopy.
 * **`text`** : __Required.__ Quote text.
 
 #### Examples
-* [Make Pluto a Planet Ago](https://hub.jhu.edu/2017/03/16/make-pluto-a-planet-again/)
-* [Johns Hopkins joins national effort to expand college access for low-income students](https://hub.jhu.edu/2016/12/13/american-talent-initiative-johns-hopkins/)
+* [With role](https://hub.jhu.edu/2017/02/16/understanding-american-muslims/)
+* [Without role](https://hub.jhu.edu/magazine/2012/spring/fine-print/)
 
 
 
@@ -174,5 +174,5 @@ _Example usage_
 
 #### Examples
 
-* [Staging a Revival](https://hub.jhu.edu/magazine/2012/summer/staging-a-revival/)
-* [Hopkins Light City](https://hub.jhu.edu/2017/03/31/johns-hopkins-light-city/)
+* [Full width](https://hub.jhu.edu/2017/03/09/bernadette-wegenstein-good-breast-screenings/)
+* [Left-aligned](https://hub.jhu.edu/2017/03/31/johns-hopkins-light-city/)
