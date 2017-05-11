@@ -22,6 +22,7 @@ Add an image gallery within bodycopy.
 
 
 
+
 ## Image
 
 Add an image within bodycopy.
@@ -62,6 +63,9 @@ _Note: Keep in mind that the `caption` and `credit` options of this shortcode sh
 * [Class Notes](https://hub.jhu.edu/magazine/2012/fall/class-notes/)
 * [Suddenly, a dodgeball game breaks out](https://hub.jhu.edu/2013/01/09/wrestling-dodgeball/)
 
+
+
+
 ## New Section
 
 Adds a new section within bodycopy.
@@ -74,6 +78,8 @@ Adds a new section within bodycopy.
 
 * [Staging a Revival](https://hub.jhu.edu/magazine/2012/summer/staging-a-revival/)
 * [Hey kid, what do you know?](https://hub.jhu.edu/magazine/2013/summer/child-development-research/)
+
+
 
 
 ## Pullquote
@@ -105,6 +111,7 @@ Displays a pullquote within bodycopy.
 
 
 
+
 ## Teaser
 
 Display a teaser.
@@ -129,6 +136,7 @@ Display a teaser.
 
 
 
+
 ## External links
 
 Display external links defined in the "Related content" area within bodycopy.
@@ -140,6 +148,8 @@ Display external links defined in the "Related content" area within bodycopy.
 #### Examples
 * [In The Long Sixties, student curators create exhibition of Danish artist's prolific work](https://hub.jhu.edu/2017/04/20/students-curate-jorn-cobra-exhibition/)
 * [Bloomberg School launches '100 Objects That Shaped Public Health' project](https://hub.jhu.edu/2016/09/13/100-objects-public-health-centennial/)
+
+
 
 
 ## YouTube
