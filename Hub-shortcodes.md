@@ -131,7 +131,7 @@ Display a teaser.
 * **`id`** : _Number_. Teaser ID.
 
 #### Examples
-* [Make Pluto a Planet Ago](https://hub.jhu.edu/2017/03/16/make-pluto-a-planet-again/)
+* [Ebola](https://hub.jhu.edu/2014/09/05/ethics-and-ebola-panel/)
 * [Redlining Baltimore](https://hub.jhu.edu/2016/04/07/redlining-baltimore-21cc/)
 
 
