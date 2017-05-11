@@ -73,6 +73,7 @@ Adds a new section within bodycopy.
 #### Examples
 
 * [Staging a Revival](https://hub.jhu.edu/magazine/2012/summer/staging-a-revival/)
+* [Hey kid, what do you know?](https://hub.jhu.edu/magazine/2013/summer/child-development-research/)
 
 
 ## Pullquote
@@ -100,6 +101,7 @@ Displays a pullquote within bodycopy.
 
 #### Examples
 * [Make Pluto a Planet Ago](https://hub.jhu.edu/2017/03/16/make-pluto-a-planet-again/)
+* [Johns Hopkins joins national effort to expand college access for low-income students](https://hub.jhu.edu/2016/12/13/american-talent-initiative-johns-hopkins/)
 
 
 
@@ -123,6 +125,7 @@ Display a teaser.
 
 #### Examples
 * [Make Pluto a Planet Ago](https://hub.jhu.edu/2017/03/16/make-pluto-a-planet-again/)
+* [Redlining Baltimore](https://hub.jhu.edu/2016/04/07/redlining-baltimore-21cc/)
 
 
 
@@ -136,6 +139,7 @@ Display external links defined in the "Related content" area within bodycopy.
 
 #### Examples
 * [In The Long Sixties, student curators create exhibition of Danish artist's prolific work](https://hub.jhu.edu/2017/04/20/students-curate-jorn-cobra-exhibition/)
+* [Bloomberg School launches '100 Objects That Shaped Public Health' project](https://hub.jhu.edu/2016/09/13/100-objects-public-health-centennial/)
 
 
 ## YouTube
@@ -161,3 +165,4 @@ _Example usage_
 #### Examples
 
 * [Staging a Revival](https://hub.jhu.edu/magazine/2012/summer/staging-a-revival/)
+* [Hopkins Light City](https://hub.jhu.edu/2017/03/31/johns-hopkins-light-city/)
