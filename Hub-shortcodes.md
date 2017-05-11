@@ -17,7 +17,7 @@ Add an image gallery within bodycopy.
 * **`id`** : _String_. Required. Gallery ID
 
 #### Examples
-* [Make Pluto a Planet Ago](https://hub.jhu.edu/2017/03/16/make-pluto-a-planet-again/)
+* [Pluto's planet status](https://hub.jhu.edu/2017/03/16/make-pluto-a-planet-again/)
 * [President's Day of Service](https://hub.jhu.edu/2016/09/26/presidents-day-of-service-2016-fall/)
 
 
