@@ -61,7 +61,7 @@ _Note: Keep in mind that the `caption` and `credit` options of this shortcode sh
 
 #### Examples
 * [square, left-aligned](https://hub.jhu.edu/2016/06/22/ebola-suit-improvements-cbid-dupont/)
-* [medium, left- and right-aligned](https://hub.jhu.edu/2016/06/01/margaret-brent-school-single-carrot-theatre/)
+* [medium, left-aligned](https://hub.jhu.edu/2017/05/12/nphc-black-fraternities-sororities-hopkins/)
 * [full width](https://hub.jhu.edu/2013/01/09/wrestling-dodgeball/)
 
 
