@@ -40,6 +40,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 5/8/17 | 4.3 | cURL logging, HTTP worker DI |
 | 5/9/17 | 4.4 | Switch from cURL to PHP streams |
 | 5/10/17 | 4.5 | Switched back to cURL, logged only requests that resulted in an error |
+| 5/12/17 | 4.6 | Merged in QA stuff |
 
 
 ## Hub API
@@ -68,6 +69,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 4/25/17 | 1.23 | Locked libraries to tag |
 | 4/30/17 | 2.0 | Akamai |
 | 5/2/17 | 2.1| Removed lingering 'beta' stuff |
+| 5/12/17 | 2.2 | Merged in QA stuff |
 
 
 ## jhu.edu
