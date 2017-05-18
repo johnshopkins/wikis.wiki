@@ -99,3 +99,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 5/4/17 | 1.11 | Added logging to http-exchange |
 | 5/10/17 | 1.12 | Updated http-exchange for more detailed logging |
 | 5/16/17 | 1.13 | Merged in QA stuff |
+| 5/18/17 | 1.14 | Code cleanup |
