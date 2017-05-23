@@ -71,6 +71,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 4/30/17 | 2.0 | Akamai |
 | 5/2/17 | 2.1| Removed lingering 'beta' stuff |
 | 5/12/17 | 2.2 | Merged in QA stuff |
+| 5/23/17 | 2.2.1 | Rendered 404 when collection endpoints return no results |
 
 
 ## jhu.edu
