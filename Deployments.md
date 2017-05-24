@@ -42,6 +42,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 5/10/17 | 4.5 | Switched back to cURL, logged only requests that resulted in an error |
 | 5/12/17 | 4.6 | Merged in QA stuff |
 | 5/13/17 | 4.6.1 | Prevented attackers from sending malicious queries to GSA |
+| 5/24/17 | 4.6.2 | Minor bugfixes |
 
 
 ## Hub API
