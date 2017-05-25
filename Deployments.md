@@ -104,3 +104,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 5/16/17 | 1.13 | Merged in QA stuff |
 | 5/18/17 | 1.14 | Code cleanup |
 | 5/18/17 | 1.14.1 | Code cleanup |
+| 5/25/17 | 1.15 | Converted news & events page to ACF |
