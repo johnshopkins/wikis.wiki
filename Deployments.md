@@ -44,6 +44,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 5/13/17 | 4.6.1 | Prevented attackers from sending malicious queries to GSA |
 | 5/24/17 | 4.6.2 | Minor bugfixes |
 | 5/25/17 | 4.6.3 | Shortcode bugfix |
+| 5/25/17 | 4.6.4 | Hub alert bugfix |
 
 
 ## Hub API
