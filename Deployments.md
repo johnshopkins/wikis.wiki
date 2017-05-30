@@ -76,6 +76,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 5/12/17 | 2.2 | Merged in QA stuff |
 | 5/23/17 | 2.2.1 | Rendered 404 when collection endpoints return no results |
 | 5/24/17 | 2.3 | Fixed shorturl module |
+| 5/30/17 | 2.3.1 | Fixed bug on terms docs |
 
 
 ## jhu.edu
