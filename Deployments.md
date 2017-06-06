@@ -114,3 +114,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 6/1/17 | 1.16 | Removed club explorer |
 | 6/1/17 | 1.17 | Embed images instead of lazyloading them |
 | 6/1/17 | 1.17.1 | Image in block in sidebar bugfix |
+| 6/6/17 | 1.18 | Removed template switching via "layout" field in favor of template field |
