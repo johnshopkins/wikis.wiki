@@ -46,6 +46,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 5/25/17 | 4.6.3 | Shortcode bugfix |
 | 5/25/17 | 4.6.4 | Hub alert bugfix |
 | 5/30/17 | 4.6.5 | Send back proper headers on not found pages |
+| 6/6/17 | 4.7 | New magazine department. GSA collection field|
 
 
 ## Hub API
