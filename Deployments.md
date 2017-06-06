@@ -78,6 +78,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 5/23/17 | 2.2.1 | Rendered 404 when collection endpoints return no results |
 | 5/24/17 | 2.3 | Fixed shorturl module |
 | 5/30/17 | 2.3.1 | Fixed bug on terms docs |
+| 6/6/17 | 2.4 | Added new department. Removed auto adding atwork channel |
 
 
 ## jhu.edu
