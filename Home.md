@@ -6,3 +6,6 @@
 
 #### jhu.edu
 * [shortcodes](https://github.com/johnshopkins/wikis/wiki/jhu.edu-shortcodes)
+
+#### Misc
+* [browser support](https://github.com/johnshopkins/wikis/wiki/Browser-support)
