@@ -48,6 +48,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 5/30/17 | 4.6.5 | Send back proper headers on not found pages |
 | 6/6/17 | 4.7 | New magazine department. GSA collection field |
 | 6/8/17 | 4.7.1 | Added magazine dept to contents page |
+| 6/13/17 | 4.7.2 | Turned email logging off |
 
 
 ## Hub API
