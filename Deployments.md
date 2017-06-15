@@ -49,6 +49,7 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 6/6/17 | 4.7 | New magazine department. GSA collection field |
 | 6/8/17 | 4.7.1 | Added magazine dept to contents page |
 | 6/13/17 | 4.7.2 | Turned email logging off |
+| 6/15/17 | 4.7.3 | Added Hub At Work feed |
 
 
 ## Hub API
