@@ -119,3 +119,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 6/6/17 | 1.18 | Removed template switching via "layout" field in favor of template field |
 | 6/8/17 | 1.18.1 | Embeded style bugfix. Added log for PHP warning |
 | 6/8/17 | 1.19 | Updated color picker to include contrast values |
+| 6/15/17 | 1.20 | Accessibility, some API refactoring |
