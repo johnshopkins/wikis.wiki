@@ -122,3 +122,4 @@ On the day before a deployment, send an email to enterprisewebservices@jhu.edu w
 | 6/8/17 | 1.19 | Updated color picker to include contrast values |
 | 6/15/17 | 1.20 | Accessibility, some API refactoring |
 | 6/15/17 | 1.20.1 | Bugfix |
+| 6/15/17 | 1.20.2 | Removed legacy stuff from API refactoring necessary for the transition |
