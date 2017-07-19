@@ -2,6 +2,6 @@ When something doesn't go as expected when using the Hub or jhu.edu, here are so
 
 1. The URL of the page that caused the issue.
 1. A screenshot of the error. If a screenshot is not possible, a detailed description of the error.
-1. What you were attempting to do when the error occurred? Be as specific as possible.
+1. What you were attempting to do when the error occurred? Be as specific as possible including the steps you took to get to the error.
 1. Send us information about your browser using [whatsmybrowser.org](http://www.whatsmybrowser.org/).
 1. Open the web inspector panel (`command + option + i` in most browsers). Open the console tab. If there are errors in the console tab, take a screenshot.
