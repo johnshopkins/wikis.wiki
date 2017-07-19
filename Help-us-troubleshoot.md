@@ -1,0 +1,6 @@
+When something doesn't go as expected when using the Hub or jhu.edu, here are some things you can send us to help us better understand the problem:
+
+1. The URL of the page that caused the issue.
+1. A screenshot of the error. If a screenshot is not possible, a detailed description of the error.
+1. What you were attempting to do when the error occurred? Be as specific as possible.
+1. Open the web inspector panel (`command + option + i` in most browsers). Open the console tab. If there are errors in the console tab, take a screenshot.
