@@ -1,11 +1,19 @@
 ## Wikis
 
-#### Hub
-* [shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-shortcodes)
-* [page modules](https://github.com/johnshopkins/wikis/wiki/Modules)
+#### Hub Factory
+* [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-shortcodes)
+
+#### Hub Manager
+* [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-WordPress-shortcodes)
+* [Page modules](https://github.com/johnshopkins/wikis/wiki/Modules)
+* [Settings](https://github.com/johnshopkins/wikis/wiki/Manager-settings)
+* [Collections](https://github.com/johnshopkins/wikis/wiki/Collections)
+
 
 #### jhu.edu
-* [shortcodes](https://github.com/johnshopkins/wikis/wiki/jhu.edu-shortcodes)
+* [Shortcodes](https://github.com/johnshopkins/wikis/wiki/jhu.edu-shortcodes)
 
 #### Misc
-* [browser support](https://github.com/johnshopkins/wikis/wiki/Browser-support)
+* [WordPress media fields](https://github.com/johnshopkins/wikis/wiki/WordPress-media-fields)
+* [Help us troubleshoot](https://github.com/johnshopkins/wikis/wiki/Help-us-troubleshoot)
+* [Browser support](https://github.com/johnshopkins/wikis/wiki/Browser-support)
