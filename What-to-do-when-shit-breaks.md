@@ -1,5 +1,5 @@
 ### Newly uploaded images to the Hub are rending as 404s
-A server process called _gearmand_ runs a program that syncs images to Akamai, which then allows them to be displayed on the Hub. If this process stops working, images will no longer be synced to Akamai. Follow these steps to troubleshoot:
+A server process called _gearmand_ runs a program that syncs images to Akamai, which then allows them to be displayed on the Hub. If this process stops working, images will no longer be synced to Akamai and therefore be rendered as 404s. Follow these steps to fix/troubleshoot:
 
 * Ask editors to temporarily stop uploading images until the problem is solved.
 * Sync all images from the production server by running `npm run sync-uploads` from the hub repo.
