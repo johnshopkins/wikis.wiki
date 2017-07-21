@@ -8,7 +8,7 @@ A server process called _gearmand_ runs a program that syncs images to Akamai, w
   * Open the gearman log: `vi /var/www/sites/hubapi/shared/logs/gearman.log`
   * Press `shift + g` to go to the bottom of the log
   * Make a note of the last image successfully synced to Akamai
-  * To get out of vi, type `:q + enter`
+  * To get out of vim, type `:q + enter`
   * Log into Drupal. Go to Content > Media and find the image that was the last to be successfully synced. Copy the filenames of every image that was uploaded after that image.
 * Sync the images to Akamai:
   * Switch to the hubapi repo and go into the scripts directory: `cd public/factory/scripts/jhu`
