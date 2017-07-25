@@ -47,8 +47,8 @@
 
 ## magazine.jhu.edu
 
-* __Test__: cifs://ewsdockerdfs01.win.ad.jhu.edu/test/sites/shared-magazine_test/root
-* __Production__: cifs://ewsdockerdfs01.win.ad.jhu.edu/prod/sites/shared-magazine_prod/root
+* __Test__: cifs://ewsdockerdfs01.win.ad.jhu.edu/ewsdocker$/test/sites/shared-magazine_test/root
+* __Production__: cifs://ewsdockerdfs01.win.ad.jhu.edu/ewsdocker$/prod/sites/shared-magazine_prod/root
 
 
 ## president.jhu.edu
