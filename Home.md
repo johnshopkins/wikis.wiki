@@ -1,5 +1,9 @@
 ## Wikis
 
+#### Hub
+* [Hub Wiki](https://github.com/johnshopkins/hub/wiki)
+* [What to do when shit breaks](https://github.com/johnshopkins/hub/wiki/What-to-do-when-shit-breaks)
+
 #### Hub Factory
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-shortcodes)
 
@@ -12,6 +16,7 @@
 
 
 #### jhu.edu
+* [jhu.edu wiki](https://github.com/johnshopkins/jhu.edu/wiki)
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/jhu.edu-shortcodes)
 
 #### Misc
