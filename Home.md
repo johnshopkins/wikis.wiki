@@ -1,7 +1,7 @@
 ## Wikis
 
 #### Hub
-* [Hub Wiki](https://github.com/johnshopkins/hub/wiki)
+* [Hub wiki](https://github.com/johnshopkins/hub/wiki)
 * [What to do when shit breaks](https://github.com/johnshopkins/hub/wiki/What-to-do-when-shit-breaks)
 
 #### Hub Factory
