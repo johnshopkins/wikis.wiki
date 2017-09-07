@@ -34,7 +34,11 @@
 
 #### jhu.edu
 * [jhu.edu wiki](https://github.com/johnshopkins/jhu.edu/wiki)
+* [QA checklist](https://github.com/johnshopkins/jhu.edu/wiki/QA-Checklist0
+* [Server log locations](https://github.com/johnshopkins/jhu.edu/wiki/Server-log-locations)
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/jhu.edu-shortcodes)
+* [Vagrant share](https://github.com/johnshopkins/jhu.edu/wiki/Vagrant-Share)
+* [Wordpress update checklist](https://github.com/johnshopkins/jhu.edu/wiki/WordPress-update-checklist)
 
 #### Misc
 * [WordPress media fields](https://github.com/johnshopkins/wikis/wiki/WordPress-media-fields)
