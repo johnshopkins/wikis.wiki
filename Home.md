@@ -15,7 +15,14 @@
 
 #### Hub Factory
 * [Hub API wiki](https://github.com/johnshopkins/hubapi/wiki)
+* [Daily API request size](https://github.com/johnshopkins/hubapi/wiki/Daily-API-request-size)
+* [Development and deployment](https://github.com/johnshopkins/hubapi/wiki/Development-&-deployment)
+* [How we increased the speed of trending queries](https://github.com/johnshopkins/hubapi/wiki/How-we-increased-the-speed-of-trending-queries)
+* [Importing Peabody events](https://github.com/johnshopkins/hubapi/wiki/Importing-Peabody-Events)
+* [making API keys](https://github.com/johnshopkins/hubapi/wiki/Making-API-keys)
+* [Server log locations](https://github.com/johnshopkins/hubapi/wiki/Server-log-locations)
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-shortcodes)
+* [Usage policy](https://github.com/johnshopkins/hubapi/wiki/Usage-Policy)
 
 #### Hub Manager
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-WordPress-shortcodes)
