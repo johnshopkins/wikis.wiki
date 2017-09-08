@@ -11,7 +11,7 @@
 * [Image styles](https://github.com/johnshopkins/hub/wiki/Image-styles)
 * [Lazyloading content](https://github.com/johnshopkins/hub/wiki/Lazyloading-content)
 * [QA checklist](https://github.com/johnshopkins/hub/wiki/QA-checklist)
-* [What to do when shit breaks](https://github.com/johnshopkins/hub/wiki/What-to-do-when-shit-breaks)
+* [What to do when stuff breaks](https://github.com/johnshopkins/hub/wiki/What-to-do-when-stuff-breaks)
 
 #### Hub Factory
 * [Hub API wiki](https://github.com/johnshopkins/hubapi/wiki)
