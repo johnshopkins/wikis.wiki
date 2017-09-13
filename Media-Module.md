@@ -10,7 +10,7 @@
 
 The media module allows you to upload multiple images at once, but this must be done from the Content > Files screen. _Note: zip files must be less than 2MB_
 
-_Developer note: files uploaded through a zip file are placed with a folder with the same name as the archive in the files directory._
+_Developer note: files uploaded through archive are placed with a directory with the same name as the archive in the `files` directory, not in the root of the directory._
 
 1. Navigate to Content > Files
 1. Click "+ Add file"
