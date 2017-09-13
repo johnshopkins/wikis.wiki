@@ -1,10 +1,9 @@
-## Wikis
-
-#### Hub Factory
+## Hub Factory
 * [Hub API wiki](https://github.com/johnshopkins/hubapi/wiki)
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-shortcodes)
+* [Media Module](https://github.com/johnshopkins/wikis/wiki/Media-Module) (work in progress)
 
-#### Hub
+## Hub
 * [Hub wiki](https://github.com/johnshopkins/hub/wiki)
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-WordPress-shortcodes)
 * [Settings](https://github.com/johnshopkins/wikis/wiki/Manager-settings)
@@ -12,7 +11,7 @@
 * [Page modules](https://github.com/johnshopkins/wikis/wiki/Modules)
 * [Collections](https://github.com/johnshopkins/wikis/wiki/Collections)
 
-#### jhu.edu
+## jhu.edu
 * [jhu.edu wiki](https://github.com/johnshopkins/jhu.edu/wiki)
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/jhu.edu-shortcodes)
 
