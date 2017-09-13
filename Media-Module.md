@@ -14,7 +14,7 @@ _Developer note: files uploaded through archive are placed with a directory with
 
 1. Navigate to Content > Files
 1. Click "+ Add file"
-1. In the top right corner of the page, click "Archive."
+1. In the top right corner of the page, click "Archive"
 1. Choose your .zip file in the "Upload an archive file" field. You can ignore the "Pattern" field.
 1. Click "Submit." This will take you back to the main file page.
 1. Edit each image you uploaded to add appropriate alt text, caption, and credit information
