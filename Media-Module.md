@@ -10,11 +10,11 @@
 
 The new media module allows you to upload multiple images at once, but this must be done from the Content > Files screen. _Note: zip files must be less than 2MB_
 
+_Developer note: files uploaded through a zip file are placed with a folder with the same name as the archive in the files directory._
+
 1. Navigate to Content > Files
 1. Click "+ Add file"
 1. In the top right corner of the page, click "Archive."
 1. Choose your .zip file in the "Upload an archive file" field. You can ignore the "Pattern" field.
 1. Click "Submit." This will take you back to the main file page.
-1. Select the zip file you just uploaded.
-1. Under "Update options," select "Delete selected files" and click "Update." _Note: this zip file is no longer needed since the files were extracted. Drupal keeps this file as a courtesy._
 1. Edit each image you uploaded to add appropriate alt text, caption, and credit information
