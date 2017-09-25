@@ -29,7 +29,7 @@ Add an image within bodycopy.
 
 _Note: Keep in mind that the `caption` and `credit` options of this shortcode should only be used if you need to override the caption and credit information set on the image itself. Caption and credit information can be set on images in the [Media Library](http://api.hub.jhu.edu/factory/admin/content/media)._
 
-_Sizing: Note that images inset right are slightly smaller than images inset left_._
+_Sizing: Note that images inset right are slightly smaller than images inset left._
 
 ```html
 <!-- ideal usage -->
