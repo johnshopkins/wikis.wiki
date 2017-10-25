@@ -1,6 +1,6 @@
 ## Hub Factory
 * [Hub API wiki](https://github.com/johnshopkins/hubapi/wiki)
-* [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-shortcodes)
+* [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-Factory-shortcodes)
 * [Media Module](https://github.com/johnshopkins/wikis/wiki/Media-Module)
 
 ## Hub
