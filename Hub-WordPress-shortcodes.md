@@ -3,7 +3,7 @@
 
 Displays an image object based on parameters:
 
-* **`size`**: _String_. Image size to display. Available sizes are `thumbnail`, `medium`, `large`, `full`
+* **`size`**: _String_. Image size to display. Available sizes are `thumbnail`, `medium`, `large`
 * **`align`**: _String. How to align the image when inline with text. Available alignments are `left` and `right`.
 
 
