@@ -16,7 +16,7 @@ Display the archives of either the gazette or magazine.
 
 
 #### Searchbox
-`[pubarchives collection="{collection}"]`
+`[searchbox collection="{collection}"]`
 
 Display a searchbox to search a given GSA collection.
 
