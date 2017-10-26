@@ -24,7 +24,7 @@ Display a searchbox to search a given GSA collection.
 
 
 #### Subscribe
-`[pubarchives to="{to}"]`
+`[subscribe to="{to}"]`
 
 Display a subscribe form.
 
