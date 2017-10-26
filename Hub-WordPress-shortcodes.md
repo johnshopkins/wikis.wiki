@@ -36,5 +36,5 @@ Display a subscribe form.
 
 Display a teaser or group or teasers.
 
-* **`id`**: _Number_. ID of teasers
+* **`id`**: _Number_. ID of teaser
 * **`ids`**: _String_. Comma-separated list of IDs
