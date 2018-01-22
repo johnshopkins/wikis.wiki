@@ -3,13 +3,13 @@
 Add a dropcap to the first letter of a paragraph.
 
 ```html
-[dropcap color="{color}"]
+[dropcap color="{color}"]A[/dropcap]
 ```
 
 #### Example usage
 
 ```html
-[dropcap color="black"]
+[dropcap color="black"]L[/dropcap]orem ipsum dolor sit amet, consectetur adipiscing elit...
 ```
 
 #### Parameters
@@ -80,21 +80,27 @@ _Sizing: Note that images inset right are slightly smaller than images inset lef
 #### Parameters
 
 * **`id`** : __Required.__ ID of the image file to display.
-* **`size`** : Size of image to display. Options available: square, medium, and full_width. _Default: medium_
-* **`align`**: Alignment setting. Options available: left, right, full. _Default: left_
+* **`size`** : Size of image to display. Options available: square, medium. _Default: medium_
+* **`align`**: Alignment setting. Options available: left, right, full. Images set to full align default to the full_width size. _Default: left_
 * **`credit_override`**: Image credit. Use _only_ if you need to override the credit on the image object.
 * **`caption_override`**: Image caption. Use _only_ if you need to override the caption on the image object.
 
 #### Examples
 * [square, left-aligned](https://hub.jhu.edu/2016/06/22/ebola-suit-improvements-cbid-dupont/)
 * [medium, left-aligned](https://hub.jhu.edu/2017/05/12/nphc-black-fraternities-sororities-hopkins/)
-* [full width](https://hub.jhu.edu/2013/01/09/wrestling-dodgeball/)
+* [full-aligned](https://hub.jhu.edu/2013/01/09/wrestling-dodgeball/)
 
 
 
 ## New Section
 
-Adds a new section within bodycopy.
+Add a section delimiter within bodycopy.
+
+```html
+[newsection color="{color}"]
+```
+
+#### Example usage
 
 ```html
 [newsection color="black"]
@@ -106,8 +112,7 @@ Adds a new section within bodycopy.
 
 #### Available colors
 
-![](https://raw.githubusercontent.com/johnshopkins/wikis/master/images/hub-color-palette.png)]
-```
+![](https://raw.githubusercontent.com/johnshopkins/wikis/master/images/hub-color-palette.png)
 
 #### Examples
 
@@ -119,7 +124,7 @@ Adds a new section within bodycopy.
 
 ## Pullquote
 
-Displays a pullquote within bodycopy.
+Display a pullquote within bodycopy.
 
 ```html
 [pullquote cite="{cite}" role="{role}"]
