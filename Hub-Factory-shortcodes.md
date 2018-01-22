@@ -38,7 +38,7 @@ Add an image gallery within bodycopy.
 
 #### Parameters
 
-* **`id`** : _String_. Required. Gallery ID
+* **`id`** : _String_. __Required.__ Gallery ID
 
 #### Examples
 * [Pluto's planet status](https://hub.jhu.edu/2017/03/16/make-pluto-a-planet-again/)
@@ -169,7 +169,7 @@ Display a teaser.
 
 #### Parameters
 
-* **`id`** : _Number_. Teaser ID.
+* **`id`** : _Number_. __Required.__ Teaser ID.
 
 #### Examples
 * [Ebola](https://hub.jhu.edu/2014/09/05/ethics-and-ebola-panel/)
@@ -209,7 +209,7 @@ _Example usage_
 
 #### Parameters
 
-* **`id`** : _String_. Required. YouTube video ID
+* **`id`** : _String_. __Required.__ YouTube video ID
 * **`align`**: _String_. Alignment setting. Options available: left, full. _Default: full_
 * **`credit`**: _String_. Video credit.
 
