@@ -1,3 +1,27 @@
+## Dropcap
+
+Add a dropcap to the first letter of a paragraph.
+
+```html
+[dropcap color="{color}"]
+```
+
+#### Example usage
+
+```html
+[dropcap color="black"]
+```
+
+#### Parameters
+
+* **`color`** : _String_. Optional. Color of dropcap. _Default: light-blue_
+
+#### Available colors
+
+![](https://raw.githubusercontent.com/johnshopkins/wikis/master/images/hub-color-palette.png)
+
+
+
 ## Gallery
 
 Add an image gallery within bodycopy.
@@ -73,7 +97,16 @@ _Sizing: Note that images inset right are slightly smaller than images inset lef
 Adds a new section within bodycopy.
 
 ```html
-[newsection]
+[newsection color="black"]
+```
+
+#### Parameters
+
+* **`color`** : _String_. Optional. Color of dropcap. _Default: light-blue_
+
+#### Available colors
+
+![](https://raw.githubusercontent.com/johnshopkins/wikis/master/images/hub-color-palette.png)]
 ```
 
 #### Examples
