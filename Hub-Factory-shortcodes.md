@@ -57,10 +57,10 @@ _Sizing: Note that images inset right are slightly smaller than images inset lef
 
 ```html
 <!-- ideal usage -->
-[img id="{id}" size="{size}" align="{align}"][/img]
+[img id="{id}" size="{size}" align="{align}" enlarge="{enlarge}"][/img]
 
 <!-- caption and credit override -->
-[img id="{id}" size="{size}" align="{align}" credit="{credit_override}"]
+[img id="{id}" size="{size}" align="{align}" enlarge="{enlarge}" credit="{credit_override}"]
   {caption_override}
 [/img]
 ```
@@ -69,10 +69,10 @@ _Sizing: Note that images inset right are slightly smaller than images inset lef
 
 ```html
 <!-- ideal usage -->
-[img id="1234" size="square" align="left"][/img]
+[img id="1234" size="square" align="left" enlarge="true"][/img]
 
 <!-- caption and credit override -->
-[img id="1234" size="square" align="left" credit="This credit will overwrite any captions set on the image in the Media Library."]
+[img id="1234" size="square" align="left" enlarge="true" credit="This credit will overwrite any captions set on the image in the Media Library."]
   This caption will overwrite any captions set on the image in the Media Library.
 [/img]
 ```
@@ -82,6 +82,7 @@ _Sizing: Note that images inset right are slightly smaller than images inset lef
 * **`id`** : __Required.__ ID of the image file to display.
 * **`size`** : Size of image to display. Options available: square, medium. _Default: medium_
 * **`align`**: Alignment setting. Options available: left, right, full. Images set to full align default to the full_width size. _Default: left_
+* **`enlarge`**: Enable image enlargement. _Default: false_
 * **`credit_override`**: Image credit. Use _only_ if you need to override the credit on the image object.
 * **`caption_override`**: Image caption. Use _only_ if you need to override the caption on the image object.
 
