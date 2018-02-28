@@ -80,8 +80,8 @@ _Sizing: Note that images inset right are slightly smaller than images inset lef
 #### Parameters
 
 * **`id`** : __Required.__ ID of the image file to display.
-* **`size`** : Size of image to display. Options available: square, medium. _Default: medium_
-* **`align`**: Alignment setting. Options available: left, right, full. Images set to full align default to the full_width size. _Default: left_
+* **`size`** : Size of image to display. Options available: small, medium, large, xlarge, xxlarge. _Default: medium_
+* **`align`**: Alignment setting. Options available: left, center, right. _Default: left_
 * **`enlarge`**: Enable image enlargement. _Default: false_
 * **`credit_override`**: Image credit. Use _only_ if you need to override the credit on the image object.
 * **`caption_override`**: Image caption. Use _only_ if you need to override the caption on the image object.
