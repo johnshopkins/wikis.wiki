@@ -53,8 +53,6 @@ Add an image within bodycopy.
 
 _Note: Keep in mind that the `caption` and `credit` options of this shortcode should only be used if you need to override the caption and credit information set on the image itself. Caption and credit information can be set on images in the [Media Library](http://api.hub.jhu.edu/factory/admin/content/media)._
 
-_Sizing: Note that images inset right are slightly smaller than images inset left._
-
 ```html
 <!-- ideal usage -->
 [img id="{id}" size="{size}" align="{align}" enlarge="{enlarge}"][/img]
@@ -85,6 +83,17 @@ _Sizing: Note that images inset right are slightly smaller than images inset lef
 * **`enlarge`**: Enable image enlargement. _Default: false_
 * **`credit_override`**: Image credit. Use _only_ if you need to override the credit on the image object.
 * **`caption_override`**: Image caption. Use _only_ if you need to override the caption on the image object.
+
+#### Sizing
+
+* Note that images inset right are slightly smaller than images inset left
+* Regular articles
+  * `large` images span the full width of the bodycopy
+  * `xlarge` and `xxlarge` images bump out into the left margin
+* Feature articles
+  * `large` images span the full width of the bodycopy
+  * `xlarge` images bump out into the left margin
+  * `xxlarge` image span the width of the entire article (like the impact image)
 
 #### Examples
 * [square, left-aligned](https://hub.jhu.edu/2016/06/22/ebola-suit-improvements-cbid-dupont/)
