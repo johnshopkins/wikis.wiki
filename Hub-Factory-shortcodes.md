@@ -145,7 +145,7 @@ Display a pullquote within bodycopy.
 #### Example usage
 
 ```html
-[pullquote cite="John Doe" role="Johns Hopkins School of Medicine"]
+[pullquote cite="John Doe" role="Johns Hopkins School of Medicine" color="black"]
   Text in the pullquote
 [/pullquote]
 ```
