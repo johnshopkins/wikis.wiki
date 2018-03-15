@@ -137,7 +137,7 @@ Add a section delimiter within bodycopy.
 Display a pullquote within bodycopy.
 
 ```html
-[pullquote cite="{cite}" role="{role}"]
+[pullquote cite="{cite}" role="{role}" color="{color}"]
   {text}
 [/pullquote]
 ```
@@ -154,6 +154,11 @@ Display a pullquote within bodycopy.
 * **`cite`** : Attribute the quote to this person.
 * **`role`** : Title/role of the person.
 * **`text`** : __Required.__ Quote text.
+* **`color`** : _String_. Optional. Color of dropcap. _Default: light-blue_
+
+#### Available colors
+
+![](https://raw.githubusercontent.com/johnshopkins/wikis/master/images/hub-color-palette.png)
 
 #### Examples
 * [With role](https://hub.jhu.edu/2017/02/16/understanding-american-muslims/)
