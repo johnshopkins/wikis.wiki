@@ -224,7 +224,8 @@ _Example usage_
 #### Parameters
 
 * **`id`** : _String_. __Required.__ YouTube video ID
-* **`align`**: _String_. Alignment setting. Options available: left, full. _Default: full_
+* **`align`**: _String_. Alignment setting. Options available: left, right, center. _Default: center_
+* **`size`** : Size to display video. Options available: small, medium, large, xlarge, xxlarge. _Default:large_
 * **`credit`**: _String_. Video credit.
 
 #### Examples
