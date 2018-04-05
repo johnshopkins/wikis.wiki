@@ -212,13 +212,13 @@ Display external links defined in the "Related content" area within bodycopy.
 Add an embedded YouTube player within bodycopy.
 
 ```html
-[youtube id="{id}" align="{align}" credit="{credit}"]
+[youtube id="{id}" align="{align}" size="{size}" credit="{credit}"]
 ```
 
 _Example usage_
 
 ```html
-[youtube id="4IP_E7efGWE" align="left" credit="Video credit"]
+[youtube id="4IP_E7efGWE" align="left" size="medium" credit="Video credit"]
 ```
 
 #### Parameters
