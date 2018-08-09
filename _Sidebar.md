@@ -1,6 +1,5 @@
 Hub Manager
 * Content Types
- * [Media](https://github.com/johnshopkins/wikis/wiki/Media)
  * [Pages](https://github.com/johnshopkins/wikis/wiki/Pages)
    * [Modules](https://github.com/johnshopkins/wikis/wiki/Modules)
  * [Collections](https://github.com/johnshopkins/wikis/wiki/Collections)
