@@ -3,15 +3,6 @@
 
 Displays a button object.
 
-#### Feed
-
-`[feed url="{feed_url}" empty="{empty_text}"]`
-
-Displays an RSS feed.
-
-* **`feed_url`**: _String_. Full URL of the RSS feed.
-* **`empty_text`**: _String. Text to display if the feed is empty.
-
 #### Image
 `[image id="1234" size="{size}" align="{align}"]`
 
