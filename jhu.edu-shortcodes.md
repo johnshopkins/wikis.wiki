@@ -9,7 +9,7 @@ Displays a button object.
 Displays an image object based on parameters:
 
 * **`size`**: _String_. Image size to display. Available sizes are `small`, `medium` or `large`
-* **`align`**: _String. How to align the image when inline with text. Available alignments are `left` and `right`.
+* **`align`**: _String_. How to align the image when inline with text. Available alignments are `left` and `right`.
 
 #### Map
 `[map id=1234 modal=true linkText="click here to open the map"]`
