@@ -18,7 +18,7 @@
 ## Public Safety Iniatives
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/publicsafetyinitiatives.jhu.edu-shortcodes)
 
-#### Misc
+## Misc
 * [WordPress media fields](https://github.com/johnshopkins/wikis/wiki/WordPress-media-fields)
 * [Help us troubleshoot](https://github.com/johnshopkins/wikis/wiki/Help-us-troubleshoot)
 * [Browser support](https://github.com/johnshopkins/wikis/wiki/Browser-support)
