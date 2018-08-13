@@ -7,6 +7,12 @@ Displays an image object based on parameters:
 * **`align`**: _String_. How to align the image when inline with text. Available alignments are `left`, `right` and `center`.
 
 
+#### Quote
+`[quote id=1234]`
+
+Displays a quote object.
+
+
 #### Teaser
 `[teaser id="{id}"]` or `[teaser ids="{ids}"]`
 
