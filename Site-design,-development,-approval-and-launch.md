@@ -28,6 +28,8 @@ The design, development, and approval process is carried out on the Quality Assu
 
 ### Migration to production server
 
+In preparation for launch, the site will be migrated to the production server. __how long before launch?__
+
 * Migration from QA to production server
   * Deploy code to production (see [Deployment Schedule](https://github.com/johnshopkins/wikis/wiki/Deployment-Schedule))
   * Migrate QA database to production database
