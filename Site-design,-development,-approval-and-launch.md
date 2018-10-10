@@ -7,9 +7,9 @@
 
 ### Production server preparation
 
-* Create virtual hosts for each domain
-* Obtain and apply SSL certificates to each domain
-* Create origin host domain for public-facing domains
+* Create virtual hosts for each domain (IT)
+* Obtain and apply SSL certificates to each domain (IT)
+* Create origin host domain for public-facing domains (IT)
 * Add new public-facing domains to SSL certificate in Akamai
 * Setup configuration for public-facing websites in Akamai
 
@@ -34,13 +34,13 @@ The design, development, and approval process is carried out on the Quality Assu
   * Migrate QA file uploads to production server
   * Sync file uploads to Akamai
 * Test production server by spoofing local hosts files to production server
-* Add internal DNS to public-facing websites
+* Add internal DNS to public-facing websites (IT)
 * Test Akamai configuration
-* Schedule security scan with Network Security - scan takes about a day once it is scheduled
-* Run security scan and mitigate any issues
+* Schedule security scan with Network Security - scan takes about a day once it is scheduled (IT)
+* Run security scan and mitigate any issues (IT)
 
 
 ### Launch
 
-* Add external DNS to public-facing websites
+* Add external DNS to public-facing websites (IT)
 
