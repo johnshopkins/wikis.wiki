@@ -11,6 +11,10 @@ Displays content from the Hub. Either use `feed` to pull in a collection of cont
 * **`articles`**: _String_. Comma-separated list of article IDs
 * **`events`**: _String_. Comma-separated list of event IDs
 
+Additional parameters available when using pulling in feeds:
+
+* **`count`**: _Integer_. Number of items to display
+
 
 #### Image
 `[image id="1234" size="{size}" align="{align}"]`
