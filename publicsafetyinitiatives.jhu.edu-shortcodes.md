@@ -1,3 +1,17 @@
+#### Hub Content
+```
+[hub feed="articles]
+[hub articles="123,432"]
+```
+
+Displays content from the Hub. Either use `feed` to pull in a collection of content or use `articles`, `announcements`, or `events` to pull in specific items. Use only one option per shortcode.
+
+* **`feed`**: _String_. Display a particular feed from the Hub. Use API syntax; for example: `tags/123/articles` or `events`
+* **`announcements`**: _String_. Comma-separated list of announcements IDs
+* **`articles`**: _String_. Comma-separated list of article IDs
+* **`events`**: _String_. Comma-separated list of event IDs
+
+
 #### Image
 `[image id="1234" size="{size}" align="{align}"]`
 
