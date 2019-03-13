@@ -32,7 +32,7 @@ Displays a quote obejct.
 
 Displays a searchbox. Note: since a searchbox is not a content type, the only way to get a searchbox in a related content area (ex: aside) is to include the shortcode in a block and assign the block to the related content area.
 
-* **`type`** : Options are: `gsa`, `club`, `field_of_study`, and `people`.
+* **`type`** : Options are: `gsa`, `field_of_study`, and `people`.
 
 #### Teaser
 `[teaser id=1234]`
