@@ -67,10 +67,10 @@ _Note: Keep in mind that the `caption` and `credit` options of this shortcode sh
 
 ```html
 <!-- ideal usage -->
-[img id="1234" size="square" align="left" enlarge="true"][/img]
+[img id="1234" size="medium" align="left" enlarge="true"][/img]
 
 <!-- caption and credit override -->
-[img id="1234" size="square" align="left" enlarge="true" credit="This credit will overwrite any captions set on the image in the Media Library."]
+[img id="1234" size="medium" align="left" enlarge="true" credit="This credit will overwrite any captions set on the image in the Media Library."]
   This caption will overwrite any captions set on the image in the Media Library.
 [/img]
 ```
