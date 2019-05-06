@@ -96,7 +96,6 @@ _Note: Keep in mind that the `caption` and `credit` options of this shortcode sh
   * `xxlarge` image span the width of the entire article (like the impact image)
 
 #### Examples
-* [square, left-aligned](https://hub.jhu.edu/2016/06/22/ebola-suit-improvements-cbid-dupont/)
 * [medium, left-aligned](https://hub.jhu.edu/2017/05/12/nphc-black-fraternities-sororities-hopkins/)
 * [full-aligned](https://hub.jhu.edu/2013/01/09/wrestling-dodgeball/)
 
