@@ -212,7 +212,7 @@ Add an embedded YouTube player within bodycopy.
 
 ```html
 [youtube id="{id}" align="{align}" size="{size}" credit="{credit}"]
-  {caption_override}
+  {caption}
 [/youtube]
 ```
 
