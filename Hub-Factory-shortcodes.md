@@ -212,12 +212,16 @@ Add an embedded YouTube player within bodycopy.
 
 ```html
 [youtube id="{id}" align="{align}" size="{size}" credit="{credit}"]
+  {caption_override}
+[/youtube]
 ```
 
 _Example usage_
 
 ```html
 [youtube id="4IP_E7efGWE" align="left" size="medium" credit="Video credit"]
+  Video caption
+[/youtube]
 ```
 
 #### Parameters
@@ -226,6 +230,7 @@ _Example usage_
 * **`align`**: _String_. Alignment setting. Options available: left, right, center. _Default: center_
 * **`size`** : Size to display video. Options available: small, medium, large, xlarge, xxlarge. _Default:large_
 * **`credit`**: _String_. Video credit.
+* **`caption`**: Video caption.
 
 #### Examples
 
