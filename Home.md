@@ -13,7 +13,6 @@
 
 ## jhu.edu
 * [jhu.edu wiki](https://github.com/johnshopkins/jhu.edu/wiki)
-* [Shortcodes](https://github.com/johnshopkins/wikis/wiki/jhu.edu-shortcodes)
 
 ## Public Safety Iniatives
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/publicsafetyinitiatives.jhu.edu-shortcodes)
