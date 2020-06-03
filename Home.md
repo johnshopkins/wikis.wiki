@@ -1,6 +1,7 @@
 ## Hub Factory
 * [Hub API wiki](https://github.com/johnshopkins/hubapi/wiki)
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-Factory-shortcodes)
+* [Rerun image sync jobs](https://github.com/johnshopkins/wikis/wiki/Drupal:-rerun-image-sync-jobs)
 * [Media Module](https://github.com/johnshopkins/wikis/wiki/Media-Module)
 
 ## Hub
