@@ -34,7 +34,7 @@ Display a subscribe form.
 #### Teaser
 `[teaser id="{id}"]` or `[teaser ids="{ids}"]`
 
-Display a teaser or group or teasers.
+Display a teaser or group or teasers. These pull from the WP teaser content type and not directly from the Hub article ID. 
 
 * **`id`**: _Number_. ID of teaser
 * **`ids`**: _String_. Comma-separated list of IDs
