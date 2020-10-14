@@ -1,3 +1,9 @@
+#### Iframe
+`[iframe width="{width}" height="{height}" src="{url}"]`
+
+Displays an iFrame. Parameters can be [any valid iFrame parameter](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe).
+
+
 #### Image
 `[img id="1234" size="{size}" align="{align}"]`
 
