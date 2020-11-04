@@ -1,5 +1,3 @@
-Versions are based on a browser's ability to use JavaScript's `function.prototype.bind` method.
-
 * Current versions of:
   * Android Chrome
   * Android FireFox
