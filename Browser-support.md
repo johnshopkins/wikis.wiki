@@ -4,6 +4,7 @@ Versions are based on a browser's ability to use JavaScript's `function.prototyp
   * Android Chrome
   * Android FireFox
   * iOS Chrome
+  * iOS FireFox
   * iOS Safari
   * Mac Chrome
   * Mac FireFox
