@@ -1,7 +1,14 @@
 Versions are based on a browser's ability to use JavaScript's `function.prototype.bind` method.
 
 * Current versions of:
-  * Chrome (mac, iOS, windows, and android)
-  * FireFox (mac and windows)
-  * Safari (mac and iOS)
+  * Android Chrome
+  * Android FireFox
+  * iOS Chrome
+  * iOS Safari
+  * Mac Chrome
+  * Mac FireFox
+  * Mac Safari
+  * PC Edge
+  * PC Chrome
+  * PC FireFox
 * IE11
