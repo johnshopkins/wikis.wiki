@@ -9,7 +9,7 @@ Versions are based on a browser's ability to use JavaScript's `function.prototyp
   * Mac Chrome
   * Mac FireFox
   * Mac Safari
-  * PC Edge
   * PC Chrome
+  * PC Edge
   * PC FireFox
 * IE11
