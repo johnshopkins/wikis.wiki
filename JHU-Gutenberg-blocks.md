@@ -1,4 +1,6 @@
-This wiki documents the custom Gutenberg blocks built for JHU WordPress hemes. Documentation on core WordPress blocks (such as paragraph, list, heading, etc...) can be found here: https://wordpress.org/support/article/blocks/. _Note: The Hub does not currently run on Gutenberg._
+This wiki documents the custom Gutenberg blocks built for JHU WordPress hemes. Documentation on core WordPress blocks (such as paragraph, list, heading, etc...) can be found here: https://wordpress.org/support/article/blocks/.
+
+_Note: This documentation does not apply to the Hub._
 
 ## Contents
 
