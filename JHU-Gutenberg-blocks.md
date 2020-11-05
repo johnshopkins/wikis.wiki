@@ -1,6 +1,6 @@
 This wiki documents the custom Gutenberg blocks built for JHU WordPress hemes. Documentation on core WordPress blocks (such as paragraph, list, heading, etc...) can be found here: https://wordpress.org/support/article/blocks/.
 
-_Note: This documentation does not apply to the Hub._
+_Note: This documentation applies to the generic and jhu.edu themes._
 
 ## Contents
 
