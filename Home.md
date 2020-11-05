@@ -12,7 +12,8 @@
 
 ## WordPress
 * [Checking on the status of a file upload](https://github.com/johnshopkins/wikis/wiki/WordPress:-Checking-on-the-status-of-a-file-upload)
-* [Generic theme blocks](https://github.com/johnshopkins/wikis/wiki/Generic-theme-blocks)
+* [Generic/JHU Gutenberg blocks](https://github.com/johnshopkins/wikis/wiki/Generic-JHU-Gutenberg-blocks)
+* [Generic/JHU themes functionality](https://github.com/johnshopkins/wikis/wiki/Generic-JHU-themes-functionality)
 * [WordPress media fields](https://github.com/johnshopkins/wikis/wiki/WordPress-media-fields)
 
 ## Misc
