@@ -24,9 +24,9 @@ Display the archives of either the gazette or magazine.
 #### Searchbox
 `[searchbox collection="{collection}"]`
 
-Display a searchbox to search a given GSA collection.
+Display a searchbox to search a given facet.
 
-* **`collection`**: _String_. `hub` or `gazette`
+* **`collection`**: _String_. `atwork`, `events`, `faculty_experts`, `gazette`, or `johns_hopkins_magazine`
 
 
 #### Subscribe
