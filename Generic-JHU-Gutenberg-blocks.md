@@ -44,7 +44,7 @@ Displays a group of featured FAQ with shortened questions and answers that can b
 * __Section description__: A description of the content in this section. Used for screen readers and will not be displayed to non-screen reader users.
 * __FAQ Page__: The page on which the featured FAQ can be found in their long form.
 * __Call to action__: A link where users can find more information.
-* __FAQs__: Featured FAQs.
+* __FAQs__: A searchable list of all FAQs in the system. Select FAQs to display.
 
 ## Open Text block
 
@@ -112,7 +112,7 @@ Displays a single item or feed of items from the Hub (announcements, articles, o
 
 ## Group block
 
-Displays a group of Hub content, teasers, or people. Available in the generic theme.
+Displays a group of Hub content or teasers. Available in the generic theme.
 
 #### Settings
 
