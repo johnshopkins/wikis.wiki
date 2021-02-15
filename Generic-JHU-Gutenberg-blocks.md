@@ -150,3 +150,8 @@ Inserts a teaser content item. Available in the generic and jhu.edu themes.
 ## Section break block
 
 Creates a section break. Available in the generic and jhu.edu themes.
+
+#### Settings
+
+* __Size__: the size of the section break - small or large. Default: small
+* __Color__: the color of the section break.
