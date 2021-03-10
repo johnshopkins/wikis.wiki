@@ -15,3 +15,8 @@ Create custom variables that contain content that needs to be reused across the 
 Displays the variable's value.
 
 * **`name`**: _String_. Name of the variable.
+
+### Iframe
+`[iframe width="{width}" height="{height}" src="{url}"]`
+
+Displays an iFrame. Parameters can be [any valid iFrame parameter](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe).
