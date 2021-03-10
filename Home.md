@@ -15,6 +15,7 @@
 * [Generic/JHU Gutenberg blocks](https://github.com/johnshopkins/wikis/wiki/Generic-JHU-Gutenberg-blocks)
 * [Generic/JHU themes functionality](https://github.com/johnshopkins/wikis/wiki/Generic-JHU-themes-functionality)
 * [WordPress media fields](https://github.com/johnshopkins/wikis/wiki/WordPress-media-fields)
+* [Wordpress shortcodes](https://github.com/johnshopkins/wikis/wiki/WordPress-shortcodes)
 
 ## Misc
 * [Help us troubleshoot](https://github.com/johnshopkins/wikis/wiki/Help-us-troubleshoot)
