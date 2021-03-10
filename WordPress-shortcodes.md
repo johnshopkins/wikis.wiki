@@ -5,7 +5,7 @@ Custom variables allow you to create small pieces of text content that can be re
 ##### Create a custom variable
 
 1. In WordPress, go to Settings > Custom Variables
-2. Click "Add variable." Enter a name for the variable, making sure it is different than all the other custom variables and only includes alphanumeric characters and underscores.
+2. Click "Add variable." Enter a name for the variable, making sure it is different than all the other variable names and only includes alphanumeric characters and underscores.
 2. Set a value for the variable.
 
 ##### Use the shortcode
