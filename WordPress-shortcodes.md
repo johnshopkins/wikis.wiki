@@ -1,6 +1,6 @@
 ### Custom variable
 
-Create custom variables that contain content that needs to be reused across the site. As an example, you may want to use a statistic across an entire site, but only need to update it in one place. Custom variables is how you can do that.
+Custom variables allow you to create small pieces of text content that can be reused across the site. As an example, you may want to use a statistic across an entire site, but only want to update it in one place. Custom variables is how you can do that.
 
 ##### Create a custom variable
 
