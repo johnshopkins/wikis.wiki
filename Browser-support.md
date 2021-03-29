@@ -8,6 +8,5 @@ Current versions of:
 * Mac FireFox
 * Mac Safari
 * PC Chrome
-* PC Edge
 * PC FireFox
 * PC Edge
