@@ -6,7 +6,7 @@
   * Available Library logos: libraries, sheridan libraries, sheridan museums
 * Need the following optional logo files: SafeZone, JHU Social Compact
 
-# Known issues with how the signature displays in certain conditions
+# Known display issues in certain conditions
 
 ## Dark mode
 
