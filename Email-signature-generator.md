@@ -5,6 +5,7 @@
   * Available Peabody logos: institute, conservatory, preparatory
   * Available Library logos: libraries, sheridan libraries, sheridan museums
 * Need the following optional logo files: SafeZone, JHU Social Compact
+* Now that a lot of people are working from home, should Address be a required field?
 
 # Known display issues in certain conditions
 
