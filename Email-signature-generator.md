@@ -22,8 +22,6 @@ To combat this display in dark mode, a small amount of padding was added around 
 
 ![Screen_Shot_2021-04-08_at_12 40 00_PM](https://user-images.githubusercontent.com/1202305/114088085-a5d06300-9882-11eb-9279-f08e6e295190.png)
 
-Note: Since the JHU logo is larger, it needed about double the extra padding as the social media icons. For this reason, in dark mode, the edges of the images do not perfectly align, but the edges of the actual logos do align. This will only be noticed in dark mode. If this is a major issue, it can be fixed by giving the social media icons and the JHU logo equal padding.
-
 ## Mac Mail
 
 The size of the JHU logo is actually 3x the size it appears in the email signature so that the logo looks crisp on screens with higher pixel density. In Mac Mail, the side effect of this is that the email window needs to be at least the width of the original image; otherwise, the logo pops out of its layout.
