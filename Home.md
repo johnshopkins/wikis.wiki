@@ -5,7 +5,6 @@
 
 ## Hub (WordPress)
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-WordPress-shortcodes)
-* [Settings](https://github.com/johnshopkins/wikis/wiki/Manager-settings)
 * [Pages](https://github.com/johnshopkins/wikis/wiki/Pages)
 * [Page modules](https://github.com/johnshopkins/wikis/wiki/Modules)
 * [Collections](https://github.com/johnshopkins/wikis/wiki/Collections)
