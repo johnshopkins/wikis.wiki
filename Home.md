@@ -1,5 +1,5 @@
 ## Analytics
-* [Hub Editorial Report](https://datastudio.google.com/u/0/reporting/2c4c4dc7-dff0-4b21-b246-6c7f7c6c40a7/page/yKkGB)
+* [Hub Editorial Report in Google Data Studio](https://datastudio.google.com/u/0/reporting/2c4c4dc7-dff0-4b21-b246-6c7f7c6c40a7/page/yKkGB)
 
 ## Hub Factory (Drupal)
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-Factory-shortcodes)
