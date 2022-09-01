@@ -12,6 +12,7 @@
 * [Collections](https://github.com/johnshopkins/wikis/wiki/Collections)
 
 ## WordPress
+* [Bookmarking posts](https://github.com/johnshopkins/wikis/wiki/Bookmarking-Posts)
 * [Checking on the status of a file upload](https://github.com/johnshopkins/wikis/wiki/WordPress:-Checking-on-the-status-of-a-file-upload)
 * [Generic/JHU Gutenberg blocks](https://github.com/johnshopkins/wikis/wiki/Generic-JHU-Gutenberg-blocks)
 * [Generic/JHU themes functionality](https://github.com/johnshopkins/wikis/wiki/Generic-JHU-themes-functionality)
