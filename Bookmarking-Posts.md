@@ -1,4 +1,4 @@
-Sometimes it can be a bit cumbersome to find the exact post you are looking to edit in the WordPress admin. To make it a little easier for you to find posts that you frequently edit, we have introduced a Bookmark feature. After you have bookmarked a posts or number of posts, simply click on the "Bookmarked" link when viewing the complete list of posts, which will take you to a page that shows only your bookmarked posts.
+Sometimes it can be a bit cumbersome to find the exact post you are looking to edit in the WordPress admin. To make it a little easier for you to find posts that you frequently edit, we have introduced a Bookmark feature.
 
 ## How to bookmark a post
 1. In the WordPress admin sidebar, click on a post type. (example: Pages, Sidebars, Collections, etc...) This will take you to a page that lists all posts of this post type.
@@ -7,4 +7,4 @@ Sometimes it can be a bit cumbersome to find the exact post you are looking to e
 
 ## How to find bookmarked posts
 1. In the WordPress admin sidebar, click on a post type. (example: Pages, Sidebars, Collections, etc...) This will take you to a page that lists all posts of this post type.
-2. Click on the "Bookmarked" filter: ![Screen Shot 2022-09-01 at 2 51 00 PM](https://user-images.githubusercontent.com/1202305/187990533-3f38c0ef-f1da-4855-a3a8-cc31378cc17e.png)
+2. Click on the "Bookmarked" filter: ![Screen Shot 2022-09-01 at 2 51 00 PM](https://user-images.githubusercontent.com/1202305/187990533-3f38c0ef-f1da-4855-a3a8-cc31378cc17e.png) When the page reloads, you will see only your bookmarked posts.
