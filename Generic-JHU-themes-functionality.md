@@ -47,6 +47,8 @@ The "update" text treatment can be added to any selection of text in a rich text
 
 ### Add tracking to a link
 
+__NOTE: TRACKING CLASS IS REMOVED ONCE TEXT IS EDITED IN VISUAL MODE. NOT RELIABLE__
+
 1. Create a link.
 2. Click on the More Options icon (three vertical dots) and click on "Edit as HTML."
 3. In the HTML, find the link you want to add tracking to. For example:
