@@ -33,19 +33,6 @@ _Note: This documentation applies to the generic and jhu.edu themes._
 
 __NOTE: TRACKING CLASS IS REMOVED ONCE TEXT IS EDITED IN VISUAL MODE. NOT RELIABLE__
 
-1. Create a link.
-2. Click on the More Options icon (three vertical dots) and click on "Edit as HTML."
-3. In the HTML, find the link you want to add tracking to. For example:
-  ```html
-  <a href="http://peabody.jhu.edu/audition-apply/">Peabody Institute admissions</a>
-  ```
-4. Add ` class="gtm-track"` within the `<a>` element. Using our previous example, this would leave you with:
-  ```html
-  <a href="http://peabody.jhu.edu/audition-apply/" class="gtm-track">Peabody Institute admissions</a>
-  ```
-6. Click on the More Options icon (three vertical dots) and click on "Edit visually."
-5. Update the post.
-
 ### Find the events in Google Analytics
 
 1. Login to the analytics dashboard of the site.
