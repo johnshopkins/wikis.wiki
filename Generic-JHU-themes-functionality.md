@@ -3,8 +3,6 @@ _Note: This documentation applies to the generic and jhu.edu themes._
 # Contents
 
 * [Section navigation](#section-navigation)
-* [Text treatments](#text-treatments)
-  * [Update](#update)
 * [Tracking clicks in post body copy](#tracking-clicks-in-post-body-copy)
 
 
@@ -16,20 +14,6 @@ _Note: This documentation applies to the generic and jhu.edu themes._
 1. Edit the top-level page in a section.
 1. In the document panel under Page Layout > Section Menu, select the menu to use for the section navigation. Generally, the site tree or header navigation is used.
 1. Ensure that all pages that fall under the top-level page have "Inherit Parent Menu" selected under Page Layout > Section Menu. This is the default setting, so it should work automatically _unless_ the pages were created before the section navigation feature was added. If this is the case, all subpages need to be resaved.
-
-
-***
-
-
-## Text treatments
-
-### Update
-
-The "update" text treatment can be added to any selection of text in a rich text enabled block. Examples of rich text blocks are the paragraph, list, and details blocks. Available in the generic theme. Example: ![new](https://user-images.githubusercontent.com/1202305/83057119-788d1480-a024-11ea-834e-69fc6a2dbefc.png)
-
-1. In a rich-text block, highlight the text to apply the update formatting to.
-2. Click on the downward arrow icon (![down](https://user-images.githubusercontent.com/1202305/83057092-6f9c4300-a024-11ea-8c10-cbcfd4a329c5.png)) to gain access to more rich text options.
-3. Click on the "Update" option to apply the update text treatment. 
 
 
 ***
