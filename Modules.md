@@ -9,6 +9,7 @@ Large are of content, usually at the top of a page.
 ### Small lead layout
 
 <img width="617" alt="small-lead" src="https://cloud.githubusercontent.com/assets/1202305/19482555/6e3c7e6c-951f-11e6-9a93-2fa94dd33226.png">
+
 ## Featured term content
 
 Area of content from a specific taxonomy term.
