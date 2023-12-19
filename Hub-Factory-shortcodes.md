@@ -3,13 +3,7 @@
 Add a dropcap to the first letter of a paragraph.
 
 ```html
-[dropcap color="{color}"]A[/dropcap]
-```
-
-#### Example usage
-
-```html
-[dropcap]L[/dropcap]orem ipsum dolor sit amet, consectetur adipiscing elit...
+[dropcap]A[/dropcap]
 ```
 
 
