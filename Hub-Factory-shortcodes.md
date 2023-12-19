@@ -9,16 +9,8 @@ Add a dropcap to the first letter of a paragraph.
 #### Example usage
 
 ```html
-[dropcap color="black"]L[/dropcap]orem ipsum dolor sit amet, consectetur adipiscing elit...
+[dropcap]L[/dropcap]orem ipsum dolor sit amet, consectetur adipiscing elit...
 ```
-
-#### Parameters
-
-* **`color`** : _String_. Optional. Color of dropcap. _Default: light-blue_
-
-#### Available colors
-
-![](https://raw.githubusercontent.com/johnshopkins/wikis/master/images/hub-color-palette.png)
 
 
 
