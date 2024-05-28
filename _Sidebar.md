@@ -8,5 +8,4 @@ Hub Manager
 * [Settings](https://github.com/johnshopkins/wikis/wiki/settings)
 
 Misc
-* [Hub and jhu.edu development and deployment](https://github.com/johnshopkins/wikis/wiki/Hub-and-jhu.edu-development-and-deployment)
 * [Deployments](https://github.com/johnshopkins/wikis/wiki/Deployments)
