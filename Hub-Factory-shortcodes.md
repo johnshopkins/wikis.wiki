@@ -173,6 +173,19 @@ Display external links defined in the "Related content" area within bodycopy.
 
 
 
+## Key points
+
+Display key points defined in the "Key points" field within bodycopy.
+
+```html
+[key_points]
+```
+
+#### Examples
+
+
+
+
 ## YouTube
 
 Add an embedded YouTube player within bodycopy.
