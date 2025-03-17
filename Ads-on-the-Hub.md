@@ -27,6 +27,7 @@ Ads display at different sizes depending on the size of the user’s device. To 
     4. **Cube**: upload the cube image. Make sure to provide informative and accurate alternative text for users that utilize screen readers.
     5. **Rectangle**: upload the cube image. Make sure to provide informative and accurate alternative text for users that utilize screen readers.
     6. **Campaign(s)**: assign a campaign, if any, to the promo.
+5. When ready, publish the promotion by checking the "Published" checkbox in the sidebar and saving.
 
 # Activating ads on the Hub
 
