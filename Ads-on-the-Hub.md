@@ -62,3 +62,7 @@ Display a promo from the first of these methods that contains a promo:
 - Promo contained in a campaign assigned to the section (hub, magazine, at work) AND is set to display in the section
 - Promo contained in a globally set campaign AND is set to display in the section
 - Promos set to display in the current section (could have any or no campaign assigned)
+
+# Analytics
+
+Coming soon
