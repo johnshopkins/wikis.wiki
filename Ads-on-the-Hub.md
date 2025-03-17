@@ -6,10 +6,10 @@ For each ad you want to run on the Hub, two sizes must be created to accommodate
 
 - **Cube**: 1400x1400px at 144ppi
     - Runs in the sidebar of non-feature-formatted articles and galleries.
-    - Examples: [[Article](https://hub.jhu.edu/2017/03/16/make-pluto-a-planet-again/)](https://hub.jhu.edu/2017/03/16/make-pluto-a-planet-again/), [[Gallery](https://hub.jhu.edu/gallery/2024/11/18/center-for-staff-life-design-is-officially-open/)](https://hub.jhu.edu/gallery/2024/11/18/center-for-staff-life-design-is-officially-open/)
+    - Examples: [Article](https://hub.jhu.edu/2017/03/16/make-pluto-a-planet-again/), [Gallery](https://hub.jhu.edu/gallery/2024/11/18/center-for-staff-life-design-is-officially-open/)
 - **Rectangle**: 1900x536px at 144ppi
     - Runs on feature-formatted articles and galleries just after the bodycopy.
-    - Examples: [[Article](https://hub.jhu.edu/2025/03/05/engineering-genes-to-grow-bigger-tomatoes-and-eggplants/)](https://hub.jhu.edu/2025/03/05/engineering-genes-to-grow-bigger-tomatoes-and-eggplants/), [[Gallery](https://hub.jhu.edu/gallery/2025/02/20/engineers-tower-of-power-spaghetti-structures/)](https://hub.jhu.edu/gallery/2025/02/20/engineers-tower-of-power-spaghetti-structures/)
+    - Examples: [Article](https://hub.jhu.edu/2025/03/05/engineering-genes-to-grow-bigger-tomatoes-and-eggplants/), [Gallery](https://hub.jhu.edu/gallery/2025/02/20/engineers-tower-of-power-spaghetti-structures/)
 
 ## Accessibility
 
