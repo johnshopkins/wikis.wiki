@@ -21,7 +21,7 @@ Ads display at different sizes depending on the size of the user’s device. To 
 2. Under the “Manage” tab, click on the “Content” tab.
 3. Click the “Add Content” button, then select “Promo.”
 4. Fill out the fields on the Promo content type:
-    1. **Title**: a descriptive name that represents the ad. This title will be used in the *Content* tab as well as the analytics reports.
+    1. **Title**: a descriptive name that represents the ad. This title will be used in the "Content" tab as well as the analytics reports.
     2. **Display locations**: specify which sections of the Hub this ad can appear on.
     3. **Link**: the clickthrough destination of the promotion
     4. **Cube**: upload the cube image. Make sure to provide informative and accurate alternative text for users that utilize screen readers.
