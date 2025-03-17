@@ -15,7 +15,7 @@ For each ad you want to run on the Hub, two sizes must be created to accommodate
 
 Ads display at different sizes depending on the size of the user’s device. To ensure the text in an ad is legible to all users, ensure that text does not render smaller than 11pt when the ad is 310 pixels wide, which is the smallest size an ad will display.
 
-# Creating the promo
+# Creating the ad (promo)
 
 1. Log into the Hub API CMS (Drupal): [https://dpadmin.api.hub.jhu.edu/factory/](https://local.dpadmin.api.hub.jhu.edu/factory/)
 2. Under the “Manage” tab, click on the “Content” tab.
