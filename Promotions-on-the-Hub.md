@@ -75,4 +75,4 @@ On the At Work homepage, there are two promotional spots to fill.
 
 # Analytics
 
-[[Looker Studio Report](https://lookerstudio.google.com/u/0/reporting/3a4f626d-f880-491e-8dcc-44bd9de19da4/page/bU9CF)](https://lookerstudio.google.com/u/0/reporting/3a4f626d-f880-491e-8dcc-44bd9de19da4/page/bU9CF)
+[Looker Studio Report](https://lookerstudio.google.com/u/0/reporting/3a4f626d-f880-491e-8dcc-44bd9de19da4/page/bU9CF)
