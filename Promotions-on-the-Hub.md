@@ -37,7 +37,7 @@ The short answer is: yes. The long answer is: you probably shouldn’t.
 
 Impressions and clickthroughs are tied to the promotion’s content ID, which is unique per Promo object in the API. If you assign multiple cube and multiple rectangle images to a single promotion, there isn’t a way to tell which of the cube and which of the rectangle images performed the best.
 
-To get a thorough understanding of which images performed the best, upload one cube and one rectangle image per promotion.
+To get a thorough understanding of which images performed the best, upload one cube and one rectangle image per Promo object.
 
 # Activating promotions on the Hub website
 
