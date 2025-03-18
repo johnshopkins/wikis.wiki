@@ -41,8 +41,8 @@ Ads display at different sizes depending on the size of the user’s device. To 
         1. Collection: campaign
         2. ID: campaign ID
     2. **Section overrides**: To use a setting different from the global setting in a section on the Hub, turn on the “Override?” option on that section and adjust the “Campaign(s)” setting to the desired configuration for that section.
-        1. Collection: campaign
-        2. ID: campaign ID
+        1. Collection: "campaigns"
+        2. ID: the campaign ID
 
 # Display strategy
 
