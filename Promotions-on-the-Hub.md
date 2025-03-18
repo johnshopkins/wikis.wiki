@@ -35,7 +35,7 @@ Promotions are served on the Hub from the Hub API. To add a promotion to the API
 
 The short answer is: yes. The long answer is: you probably shouldn’t.
 
-Impressions and clickthroughs are tied to the promotion’s content ID, which is unique per promotion object in the API. If you assign multiple cube and multiple rectangle images to a single promotion, there isn’t a way to tell which of the cube and which of the rectangle images performed the best.
+Impressions and clickthroughs are tied to the promotion’s content ID, which is unique per Promo object in the API. If you assign multiple cube and multiple rectangle images to a single promotion, there isn’t a way to tell which of the cube and which of the rectangle images performed the best.
 
 To get a thorough understanding of which images performed the best, upload one cube and one rectangle image per promotion.
 
