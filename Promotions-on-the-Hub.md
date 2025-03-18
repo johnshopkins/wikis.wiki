@@ -60,7 +60,7 @@ Promotions are chosen for display according to a procedural flow. The process en
 
 Articles and galleries have one promotional spot to fill. In this example, we assume that we are viewing an article in the Magazine section.
 
-1. **If a campaign(s) is set on the Magazine article,** a random promotion from the campaign(s) set on the Magazine article is requested from the API.
+1. **If a campaign(s) is set on the Magazine article,** a random promotion from the campaign(s) set on the Magazine article that can also display in the Magazine section is requested from the API.
 2. **If a campaign is set on the Magazine section,** a random promotion assigned to the Magazine section campaign that can also display in the Magazine section is requested from the API.
 3. **If there is a globally set campaign**, a random promotion assigned to the globally set campaign that can also display in the Magazine section is requested from the API.
 4. **Otherwise**, a promotion that can display in the Magazine section, regardless of campaign, is requested from the API.
