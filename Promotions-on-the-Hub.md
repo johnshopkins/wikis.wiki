@@ -61,16 +61,16 @@ Promotions are chosen for display according to a procedural flow. The process en
 Articles and galleries have one promotional spot to fill. In this example, we assume that we are viewing an article in the Magazine section.
 
 1. **If a campaign(s) is set on the Magazine article,** a random promotion from the campaign(s) set on the Magazine article that can also display in the Magazine section is requested from the API.
-2. **If a campaign is set on the Magazine section,** a random promotion assigned to the Magazine section campaign that can also display in the Magazine section is requested from the API.
-3. **If there is a globally set campaign**, a random promotion assigned to the globally set campaign that can also display in the Magazine section is requested from the API.
+2. **If a campaign(s) is set on the Magazine section,** a random promotion assigned to the Magazine section campaign(s) that can also display in the Magazine section is requested from the API.
+3. **If there is a globally set campaign(s)**, a random promotion assigned to the globally set campaign(s) that can also display in the Magazine section is requested from the API.
 4. **Otherwise**, a promotion that can display in the Magazine section, regardless of campaign, is requested from the API.
 
 ## At Work Homepage
 
 On the At Work homepage, there are two promotional spots to fill.
 
-1. **If a campaign is set on the At Work section**, random promotions assigned to the At Work section campaign that can also display in the At Work section are requested from the API.
-2. **If there is a globally set campaign**, random promotions assigned to the globally set campaign that can also display in the At Work section are requested from the API
+1. **If a campaign(s) is set on the At Work section**, random promotions assigned to the At Work section campaign(s) that can also display in the At Work section are requested from the API.
+2. **If there is a globally set campaign(s)**, random promotions assigned to the globally set campaign(s) that can also display in the At Work section are requested from the API
 3. **Otherwise**, promotions that can display in the At work section, regardless of campaign, are requested from the API.
 
 # Analytics
