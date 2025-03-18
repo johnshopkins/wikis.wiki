@@ -47,10 +47,10 @@ To customize how promotions display on the Hub, follow these instructions:
 2. In side sidebar, hover over “Settings”, then select “Promos.”
 3. **Display ads? field group**
     1. **Global**: To turn on ads across the Hub, turn this setting to *Yes.*
-    2. **Section overrides**: To use a setting different from the global setting in a section on the Hub, turn on the “Override?” option on that section and adjust the “Display ads?” setting to the desired configuration for that section.
+    2. **Section overrides**: To use a setting different from the global setting in a section on the Hub, turn on the “Override?” option in that section and adjust the “Display ads?” setting to the desired configuration for that section.
 4. **Active campaign(s) field group**
     1. **Global**: To pull ads from a specific campaign or campaigns across the Hub, add the campaign(s) by ID. Set the “collection” as “campaigns” and the ID as the campaign ID, which can be found in the [Hub API CMS](https://dpadmin.api.hub.jhu.edu/factory/).
-    2. **Section overrides**: To use a setting different from the global setting in a section on the Hub, turn on the “Override?” option on that section and adjust the “Campaign(s)” setting to the desired configuration for that section.
+    2. **Section overrides**: To use a setting different from the global setting in a section on the Hub, turn on the “Override?” option in that section and adjust the “Campaign(s)” setting to the desired configuration for that section.
 
 # Logic behind promotion display
 
