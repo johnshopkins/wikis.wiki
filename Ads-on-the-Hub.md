@@ -50,8 +50,7 @@ Ads display at different sizes depending on the size of the user’s device. To 
 
 Display promos from the first of these methods that contains promos:
 
-- Promos contained in a campaign assigned to the At Work section AND are set to display in At Work
-- Promos contained in a globally set campaign AND are set to display in At Work
+- Promos contained in a campaign assigned to the At Work section AND are set to display in At Work. If a campaign is not specifically assigned to the At Work section, the globally set campaign is used.
 - Promos set to display in the At Work section (could have any or no campaign assigned)
 
 ## Articles and Galleries
@@ -59,8 +58,7 @@ Display promos from the first of these methods that contains promos:
 Display a promo from the first of these methods that contains a promo:
 
 - Promo contained in the same campaign as the article or gallery AND is set to display in the section
-- Promo contained in a campaign assigned to the section (hub, magazine, at work) AND is set to display in the section
-- Promo contained in a globally set campaign AND is set to display in the section
+- Promo contained in a campaign assigned to the section AND is set to display in the section. If a campaign is not specifically assigned to a section, the globally set campaign is used.
 - Promos set to display in the current section (could have any or no campaign assigned)
 
 # Analytics
