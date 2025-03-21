@@ -13,6 +13,8 @@
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-WordPress-shortcodes)
 * [Page modules](https://github.com/johnshopkins/wikis/wiki/Modules)
 * [Collections](https://github.com/johnshopkins/wikis/wiki/Collections)
+* [Blog functionality](https://github.com/johnshopkins/wikis/wiki/Blog-functionality)
+    * [jhu.edu: Campus Response](https://github.com/johnshopkins/wikis/wiki/jhu.edu:-Campus-Response)
 
 ## WordPress
 * [Bookmarking posts](https://github.com/johnshopkins/wikis/wiki/Bookmarking-Posts)
