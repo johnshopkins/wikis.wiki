@@ -43,7 +43,7 @@ If your website is a blog-based website, it makes sense for the homepage to be a
 
 ## Custom homepage
 
-But our websites generally are not centered around a blog and have a static page as their homepage. If this is the case for you, you will need to create the blog homepage yourself. Let’s continue with the assumption that your blog posts and archive pages have been given the `blog` prefix from the previous [[Custom Structure](https://www.notion.so/Blog-functionality-1bd70c7f162f80efacb0c0d638275810?pvs=21)](https://www.notion.so/Blog-functionality-1bd70c7f162f80efacb0c0d638275810?pvs=21) section.
+But our websites generally are not centered around a blog and have a static page as their homepage. If this is the case for you, you will need to create the blog homepage yourself. Let’s continue with the assumption that your blog posts and archive pages have been given the `blog` prefix from the previous [Custom Structure](https://www.notion.so/Blog-functionality-1bd70c7f162f80efacb0c0d638275810?pvs=21) section.
 
 In these instructions, we will create the blog homepage with a list of the most recent posts and a link to the latest yearly archive available.
 
