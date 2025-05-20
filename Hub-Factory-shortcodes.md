@@ -216,3 +216,56 @@ _Example usage_
 
 * [Full width](https://hub.jhu.edu/2017/03/09/bernadette-wegenstein-good-breast-screenings/)
 * [Left-aligned](https://hub.jhu.edu/2017/03/31/johns-hopkins-light-city/)
+
+
+
+
+## Video
+
+Add a video within bodycopy.
+
+_Note: Keep in mind that the `caption` and `credit` options of this shortcode should only be used if you need to override the caption and credit information set on the video itself. Caption and credit information can be set on videos in the [Media Library](http://api.hub.jhu.edu/factory/admin/content/media)._
+
+```html
+<!-- ideal usage -->
+[video id="{id}" size="{size}" align="{align}"][/video]
+
+<!-- caption and credit override -->
+[video id="{id}" credit="{credit_override}"]
+  {caption_override}
+[/video]
+```
+
+#### Example usage
+
+```html
+<!-- ideal usage -->
+[video id="1234" size="medium" align="left"][/video]
+
+<!-- caption and credit override -->
+[video id="1234" credit="This credit will overwrite any captions set on the video in the Media Library."]
+  This caption will overwrite any captions set on the video in the Media Library.
+[/video]
+```
+
+#### Parameters
+
+* **`id`** : __Required.__ ID of the remotely hosted video to display.
+* **`size`** : Size of video to display. Options available: small, medium, large, xlarge, xxlarge. _Default: large_
+* **`align`**: Alignment setting. Options available: left, center, right. _Default: center_
+* **`credit_override`**: Video credit. Use _only_ if you need to override the credit on the video object.
+* **`caption_override`**: Video caption. Use _only_ if you need to override the caption on the * **`credit_override`**: Video credit. Use _only_ if you need to override the credit on the video object.
+ object.
+
+#### Sizing
+
+* Note that videos inset right are slightly smaller than images inset left
+* Regular articles
+  * `large` video span the full width of the bodycopy
+  * `xlarge` and `xxlarge` videos bump out into the left margin
+  * [See all size and alignment variations](https://hub.jhu.edu/2025/05/20/example-video-embed/preview/)
+* Feature articles
+  * `large` videos span the full width of the bodycopy
+  * `xlarge` videos bump out into the left margin
+  * `xxlarge` videos span the width of the entire article (like the impact video)
+  * [See all size and alignment variations](https://hub.jhu.edu/2025/05/20/example-video-embed-feature/preview/)
