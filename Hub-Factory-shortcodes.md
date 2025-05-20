@@ -83,10 +83,6 @@ _Note: Keep in mind that the `caption` and `credit` options of this shortcode sh
   * `xxlarge` image span the width of the entire article (like the impact image)
   * [See all size and alignment variations](https://hub.jhu.edu/2025/05/20/example-image-embed-feature/preview/)
 
-#### Examples
-* [medium, left-aligned](https://hub.jhu.edu/2017/05/12/nphc-black-fraternities-sororities-hopkins/)
-* [full-aligned](https://hub.jhu.edu/2013/01/09/wrestling-dodgeball/)
-
 
 
 ## New Section
