@@ -76,10 +76,12 @@ _Note: Keep in mind that the `caption` and `credit` options of this shortcode sh
 * Regular articles
   * `large` images span the full width of the bodycopy
   * `xlarge` and `xxlarge` images bump out into the left margin
+  * [See all size and alignment variations](https://hub.jhu.edu/2025/05/20/example-image-embed/preview/)
 * Feature articles
   * `large` images span the full width of the bodycopy
   * `xlarge` images bump out into the left margin
   * `xxlarge` image span the width of the entire article (like the impact image)
+  * [See all size and alignment variations](https://hub.jhu.edu/2025/05/20/example-image-embed-feature/preview/)
 
 #### Examples
 * [medium, left-aligned](https://hub.jhu.edu/2017/05/12/nphc-black-fraternities-sororities-hopkins/)
