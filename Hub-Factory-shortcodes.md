@@ -6,6 +6,12 @@ Add a dropcap to the first letter of a paragraph.
 [dropcap]A[/dropcap]
 ```
 
+#### Example usage
+
+```html
+[dropcap]L[/dropcap]orem ipsum dolor sit amet, consectetur adipiscing elit. Integer fermentum, est non malesuada dapibus, nisi enim mollis risus, sit amet aliquet tellus mi id erat. Suspendisse finibus ante id odio sagittis, a posuere ligula sollicitudin. Quisque congue tellus libero, laoreet rutrum leo vehicula eu. Praesent rutrum ante et tempus suscipit.
+```
+
 
 
 ## Gallery
