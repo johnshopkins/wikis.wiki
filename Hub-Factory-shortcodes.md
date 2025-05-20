@@ -72,7 +72,7 @@ _Note: Keep in mind that the `caption` and `credit` options of this shortcode sh
 
 #### Sizing
 
-* Note that images inset right are slightly smaller than images inset left
+* Note that images aligned to the right are slightly smaller than images aligned to the left
 * Regular articles
   * `large` images span the full width of the bodycopy
   * `xlarge` and `xxlarge` images bump out into the left margin
@@ -259,7 +259,7 @@ _Note: Keep in mind that the `caption` and `credit` options of this shortcode sh
 
 #### Sizing
 
-* Note that videos inset right are slightly smaller than images inset left
+* Note that videos aligned to the right are slightly smaller than videos aligned to the left
 * Regular articles
   * `large` video span the full width of the bodycopy
   * `xlarge` and `xxlarge` videos bump out into the left margin
