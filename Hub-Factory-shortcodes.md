@@ -185,42 +185,6 @@ Display key points defined in the "Key points" field within bodycopy.
 [key_points]
 ```
 
-#### Examples
-
-
-
-
-## YouTube
-
-Add an embedded YouTube player within bodycopy.
-
-```html
-[youtube id="{id}" align="{align}" size="{size}" credit="{credit}"]
-  {caption}
-[/youtube]
-```
-
-_Example usage_
-
-```html
-[youtube id="4IP_E7efGWE" align="left" size="medium" credit="Video credit"]
-  Video caption
-[/youtube]
-```
-
-#### Parameters
-
-* **`id`** : _String_. __Required.__ YouTube video ID
-* **`align`**: _String_. Alignment setting. Options available: left, right, center. _Default: center_
-* **`size`** : Size to display video. Options available: small, medium, large, xlarge, xxlarge. _Default:large_
-* **`credit`**: _String_. Video credit.
-* **`caption`**: Video caption.
-
-#### Examples
-
-* [Full width](https://hub.jhu.edu/2017/03/09/bernadette-wegenstein-good-breast-screenings/)
-* [Left-aligned](https://hub.jhu.edu/2017/03/31/johns-hopkins-light-city/)
-
 
 
 
