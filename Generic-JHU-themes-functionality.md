@@ -1,12 +1,5 @@
 _Note: This documentation applies to the generic and jhu.edu themes._
 
-# Contents
-
-* [Section navigation](#section-navigation)
-* [Tracking clicks in post body copy](#tracking-clicks-in-post-body-copy)
-
-
-
 ## Section navigation
 
 ### Add section navigation to a section
