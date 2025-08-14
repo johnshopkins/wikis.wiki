@@ -177,12 +177,12 @@ Display external links defined in the "Related content" area within bodycopy.
 
 
 
-## Key points
+## Key takeaways
 
-Display key points defined in the "Key points" field within bodycopy.
+Display key takeaways defined in the "Key takeaways" field within bodycopy.
 
 ```html
-[key_points]
+[key_takeaways]
 ```
 
 
