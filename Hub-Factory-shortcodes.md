@@ -222,7 +222,8 @@ _Note: Keep in mind that the `caption` and `credit` options of this shortcode sh
 * **`size`** : Size of video to display. Options available: small, medium, large, xlarge, xxlarge. _Default: large_
 * **`align`**: Alignment setting. Options available: left, center, right. _Default: center_
 * **`credit_override`**: Video credit. Use _only_ if you need to override the credit on the video object.
-* **`caption_override`**: Video caption. Use _only_ if you need to override the caption on the * **`credit_override`**: Video credit. Use _only_ if you need to override the credit on the video object.
+* **`caption_override`**: Video caption. Use _only_ if you need to override the caption on the video object.
+* **`credit_override`**: Video credit. Use _only_ if you need to override the credit on the video object.
  object.
 
 #### Sizing
