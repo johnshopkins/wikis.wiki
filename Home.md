@@ -3,7 +3,6 @@
 
 ## Hub Factory (Drupal)
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-Factory-shortcodes)
-* [Checking on the status of a file upload](https://github.com/johnshopkins/wikis/wiki/Drupal:-Checking-on-the-status-of-a-file-upload)
 * [Media Module](https://github.com/johnshopkins/wikis/wiki/Media-Module)
 
 ## Hub (WordPress)
@@ -11,7 +10,6 @@
 
 ## WordPress
 * [Bookmarking posts](https://github.com/johnshopkins/wikis/wiki/Bookmarking-Posts)
-* [Checking on the status of a file upload](https://github.com/johnshopkins/wikis/wiki/WordPress:-Checking-on-the-status-of-a-file-upload)
 * [Generic/JHU Gutenberg blocks](https://github.com/johnshopkins/wikis/wiki/Generic-JHU-Gutenberg-blocks)
 * [Blog functionality](https://github.com/johnshopkins/wikis/wiki/Blog-functionality)
     * [jhu.edu: Campus Response](https://github.com/johnshopkins/wikis/wiki/jhu.edu:-Campus-Response)
