@@ -8,7 +8,6 @@
 
 ## Hub (WordPress)
 * [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-WordPress-shortcodes)
-* [Page modules](https://github.com/johnshopkins/wikis/wiki/Modules)
 
 ## WordPress
 * [Bookmarking posts](https://github.com/johnshopkins/wikis/wiki/Bookmarking-Posts)
