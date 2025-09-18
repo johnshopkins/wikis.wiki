@@ -13,7 +13,6 @@
 * [Bookmarking posts](https://github.com/johnshopkins/wikis/wiki/Bookmarking-Posts)
 * [Checking on the status of a file upload](https://github.com/johnshopkins/wikis/wiki/WordPress:-Checking-on-the-status-of-a-file-upload)
 * [Generic/JHU Gutenberg blocks](https://github.com/johnshopkins/wikis/wiki/Generic-JHU-Gutenberg-blocks)
-* [Wordpress shortcodes](https://github.com/johnshopkins/wikis/wiki/WordPress-shortcodes)
 * [Blog functionality](https://github.com/johnshopkins/wikis/wiki/Blog-functionality)
     * [jhu.edu: Campus Response](https://github.com/johnshopkins/wikis/wiki/jhu.edu:-Campus-Response)
 
