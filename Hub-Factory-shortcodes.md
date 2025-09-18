@@ -1,1 +1,1 @@
-This pages as moved to: https://webdocs.universitycommunications.jhu.edu/hub/shortcodes/
+This pages as moved to: https://webdocs.universitycommunications.jhu.edu/hubapi/shortcodes/
