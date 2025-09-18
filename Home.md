@@ -1,18 +1,1 @@
-## Promotions
-* [Promotions on the Hub](https://github.com/johnshopkins/wikis/wiki/Promotions-on-the-Hub)
-
-## Hub Factory (Drupal)
-* [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-Factory-shortcodes)
-* [Media Module](https://github.com/johnshopkins/wikis/wiki/Media-Module)
-
-## Hub (WordPress)
-* [Shortcodes](https://github.com/johnshopkins/wikis/wiki/Hub-WordPress-shortcodes)
-
-## WordPress
-* [Bookmarking posts](https://github.com/johnshopkins/wikis/wiki/Bookmarking-Posts)
-* [Generic/JHU Gutenberg blocks](https://github.com/johnshopkins/wikis/wiki/Generic-JHU-Gutenberg-blocks)
-* [Blog functionality](https://github.com/johnshopkins/wikis/wiki/Blog-functionality)
-    * [jhu.edu: Campus Response](https://github.com/johnshopkins/wikis/wiki/jhu.edu:-Campus-Response)
-
-## Misc
-[Moved to teams](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.wiki/tab::3812e336-e2fc-458e-b10c-02cb8997bf0f?context=%7B%22subEntityId%22%3A%22%7B%5C%22pageId%5C%22%3A8%2C%5C%22origin%5C%22%3A2%7D%22%2C%22channelId%22%3A%2219%3A3de9e4ced7204bb2bfea7810fcfc9a67%40thread.tacv2%22%7D&tenantId=9fa4f438-b1e6-473b-803f-86f8aedf0dec)
+Documentation has moved here: https://webdocs.universitycommunications.jhu.edu/
