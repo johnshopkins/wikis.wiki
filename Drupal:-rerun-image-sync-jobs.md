@@ -1,1 +1,0 @@
-This wiki has been updated and moved to: https://github.com/johnshopkins/wikis/wiki/Drupal:-Checking-on-the-status-of-a-file-upload
